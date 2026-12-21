@@ -1,9 +1,9 @@
 {
   "format_version": "1.0",
   "package": "testforge-public-repository",
-  "version": "2.0.0",
-  "release_date": "2026-09-05",
-  "artifact_count": 851,
+  "version": "2.0.5",
+  "release_date": "2026-12-21",
+  "artifact_count": 1153,
   "artifacts": [
     {
       "path": ".agents/plugins/marketplace.json",
@@ -37,8 +37,8 @@
     },
     {
       "path": "ARCHIVE-CUSTODY.md",
-      "size": 1917,
-      "sha256": "bc053ceb0a6896bf2d82b046b98e7a913d9bf89eadf855a12c449ba6140c7f40"
+      "size": 2100,
+      "sha256": "4a43416c51d359a0e406ca11ec0bb15a088a90dfe68c3787d8800c4a187a50cb"
     },
     {
       "path": "archive-plan-v1.1.2.json",
@@ -106,6 +106,16 @@
       "sha256": "eaac84621a1c11a89c0c7019444c13cd97724ba4c86dd64916825e7c56573002"
     },
     {
+      "path": "claude-ai/software-verification-v2.0.1.zip",
+      "size": 104156,
+      "sha256": "da9f693e64cac694088e64153374cb7ae6efc835f09f938e0a2762245fecabdf"
+    },
+    {
+      "path": "claude-ai/software-verification-v2.0.5.zip",
+      "size": 101478,
+      "sha256": "192ef21cf40c1cfe1ee01b6ae00e9fee65f671e5fa48ecca0c0cf7ce044c190d"
+    },
+    {
       "path": "claude-ai/verification-reviewer-v1.1.0.zip",
       "size": 9619,
       "sha256": "d7f9ec1faa9fbe38a8c595cdbb8a01ad1de084a1e2b403f60a66b7016aaadcd2"
@@ -136,6 +146,16 @@
       "sha256": "a8be8c746c5281a967ffd7b480a24c984dee44accf89906fdf7a958512fdf12e"
     },
     {
+      "path": "claude-ai/verification-reviewer-v2.0.1.zip",
+      "size": 22857,
+      "sha256": "e0f86d23040c780af665ac88158217dc3dd7e0531e9da4c5625e633a781c70f4"
+    },
+    {
+      "path": "claude-ai/verification-reviewer-v2.0.5.zip",
+      "size": 23037,
+      "sha256": "d988325df27da1e4788c75ac7dc987fd11450c95affde368a3ad4463aab7b033"
+    },
+    {
       "path": "CONTRIBUTING.md",
       "size": 959,
       "sha256": "57bf58033a9570984271c4e39ec79387ff09af9cbd9e81bb2736ade080452399"
@@ -161,6 +181,26 @@
       "sha256": "9004d7e6baf418eca1c46a6e220d68972f9d0cf99333e01ca6e2283153047690"
     },
     {
+      "path": "delivery/TestForge v2.0.1 Extra.md",
+      "size": 4159,
+      "sha256": "ddb9ae1e074b0a94cbe89757001e3552b26fad4aeb9bac6ead988ac965950d44"
+    },
+    {
+      "path": "delivery/TestForge v2.0.1.md",
+      "size": 3110,
+      "sha256": "de186108c3ab6e572449a93dc7747e6272e27379dea6f2f347c800140c24769d"
+    },
+    {
+      "path": "delivery/TestForge v2.0.5 Extra.md",
+      "size": 4187,
+      "sha256": "a9d404d6703acc495292bec339e0839ff8d769804854cd498a77afad29362b57"
+    },
+    {
+      "path": "delivery/TestForge v2.0.5.md",
+      "size": 3110,
+      "sha256": "045c2de3421c25d2fb40c953a42671ee4bd12d587b8020f16f1e853d80ab0397"
+    },
+    {
       "path": "delivery/TestForge.png",
       "size": 600421,
       "sha256": "9eb81f699f7b8bfdfa4b6ec41cee2883563d1d8de79bed2298167b90c212ec12"
@@ -182,8 +222,8 @@
     },
     {
       "path": "docs/index.html",
-      "size": 27182,
-      "sha256": "a5d5c4dfd401193c87357a2b2beac70cd6e6551891fa03eab5539ae822087898"
+      "size": 27121,
+      "sha256": "5d78e97b415a9b27cacbb71fe0b1fd4cd3d86c88235fc065c1e43b25f646815d"
     },
     {
       "path": "docs/SITE-SOURCE.md",
@@ -198,7 +238,7 @@
     {
       "path": "documentation-manifest.json",
       "size": 6820,
-      "sha256": "e96e91378aa16960e83d64812e571626b9445428630a945bff6d8f677d39cd29"
+      "sha256": "0daa5c10f8a2557c0907e314a4f990c193223759286b3f8cca0830a06e8cf7bd"
     },
     {
       "path": "documentation-review.json",
@@ -257,8 +297,8 @@
     },
     {
       "path": "plugins/testforge/.codex-plugin/plugin.json",
-      "size": 2001,
-      "sha256": "b9d16f6aefa2c82d10c925ad80db6f751601d261c2350feb8b692737c30818cd"
+      "size": 1992,
+      "sha256": "9a6217c5ce1ccc96540f1314ca710ef35c487d45271486fe367488cb5bd6f405"
     },
     {
       "path": "plugins/testforge/assets/testforge-answer-sheet-v1.1.1.svg",
@@ -287,8 +327,8 @@
     },
     {
       "path": "plugins/testforge/skills/software-verification/activation-examples.md",
-      "size": 949,
-      "sha256": "5b894ecfe69d30e1bf4d945162d9bf1eaa9032a5bbef4156c281047d28085b5d"
+      "size": 1164,
+      "sha256": "99e5e59face12c91633a7926e2a49958077803ddaf3c0e99dedfc040350aebb1"
     },
     {
       "path": "plugins/testforge/skills/software-verification/agents/openai.yaml",
@@ -562,8 +602,8 @@
     },
     {
       "path": "plugins/testforge/skills/software-verification/fallback/master-prompt.md",
-      "size": 7590,
-      "sha256": "1be6ab9546ff40c9eb3537efa2a4793bd66baba4db53865437cfd39dbeeedbb6"
+      "size": 7930,
+      "sha256": "b98739d099930cf00c7f75720cf33ff08b6c0b7d8da7ad7d9c46a7c5b7f05df8"
     },
     {
       "path": "plugins/testforge/skills/software-verification/fallback/output-templates.md",
@@ -597,8 +637,8 @@
     },
     {
       "path": "plugins/testforge/skills/software-verification/references/core/oracle-design.md",
-      "size": 1951,
-      "sha256": "bc772fccb596b49c9b4b1c9fe56fa0377bf75a697f11f1f43cb808a90363e6d8"
+      "size": 2217,
+      "sha256": "e1a4f221a04eaea34debc7add2bb463adbf337b32998f69b34bd34311470e4a6"
     },
     {
       "path": "plugins/testforge/skills/software-verification/references/core/release-assessment.md",
@@ -667,8 +707,8 @@
     },
     {
       "path": "plugins/testforge/skills/software-verification/references/specialized/agent-research-workflows.md",
-      "size": 4416,
-      "sha256": "fea84b039299d93f2f59104455f5ee3f4b3cc6c14cd84e62000955ba458ca6cd"
+      "size": 4363,
+      "sha256": "d9b994bf845165e1e16bc35ac7c5d2e49dbcf939228b3ef8cae593e233e9bd56"
     },
     {
       "path": "plugins/testforge/skills/software-verification/references/specialized/contract-testing.md",
@@ -787,13 +827,13 @@
     },
     {
       "path": "plugins/testforge/skills/software-verification/SKILL.md",
-      "size": 16315,
-      "sha256": "dd56282bac220fd003d85758ec39c4aed5c583a27775669a8f96e482dd32b27e"
+      "size": 7234,
+      "sha256": "8937218f4bea61b2d18ad9913c35dbeb6c3a4640702daa886e9322d9279b76ee"
     },
     {
       "path": "plugins/testforge/skills/verification-reviewer/adversarial-checks.md",
-      "size": 1145,
-      "sha256": "325b3079dc7ea8891d8caf52bb76fa030939da14709ab7773b8bcb384f606c42"
+      "size": 1359,
+      "sha256": "43ee1c028775c26206fd8695874ccdee1db5c012d978f861f5d1fda373db5d25"
     },
     {
       "path": "plugins/testforge/skills/verification-reviewer/agents/openai.yaml",
@@ -852,13 +892,13 @@
     },
     {
       "path": "plugins/testforge/skills/verification-reviewer/SKILL.md",
-      "size": 5229,
-      "sha256": "8c058059f83d1b22f8f38cbe20023497d91c0029a6828c5d8610f83892642f6e"
+      "size": 5422,
+      "sha256": "22d0444b3f8ac3ea7b14eec5d4ab73622ce558ff5e95b22ddac49ec282e810e9"
     },
     {
       "path": "README.md",
-      "size": 10085,
-      "sha256": "2ad67573d8ae1101ae888b8c76f195167a54ee7654ad3dcd603cf8fcba48c620"
+      "size": 10160,
+      "sha256": "1585b4176fb32adf7270183aa8ca8268cb315e29cc317ff214b7a04cb4d0aca9"
     },
     {
       "path": "release-docs/CAPABILITIES.md",
@@ -872,8 +912,8 @@
     },
     {
       "path": "release-docs/DESCRIPTION-CUSTODY.md",
-      "size": 697,
-      "sha256": "e02215f9cb9a35a87ca907926e06237648e28ec7374472324a3cdd7cebb4d922"
+      "size": 645,
+      "sha256": "69c4a2428bbbf3bdd18434c5adbfe484b5a58e9fb4a9e5b483d975dedaaf2a05"
     },
     {
       "path": "release-docs/HOST-EVIDENCE-BOUNDARY.md",
@@ -883,12 +923,12 @@
     {
       "path": "release-docs/INSTALL-CLAUDE.md",
       "size": 2220,
-      "sha256": "9f4a73960e37052baa52ab48ac1489434993ffba50cfde743fb4d42e654bdd68"
+      "sha256": "3e6f9ff774a8792c38df287c1729974fee85ab8eace72825d2dcc9ae1834e576"
     },
     {
       "path": "release-docs/INSTALL-CODEX.md",
       "size": 2809,
-      "sha256": "13c9166fba4aa8be83fef793834c3a8dac1b2e6a191bb366b16901c3379b3da3"
+      "sha256": "ce3c4e23f77fc3887d879a9ddffabafacb4565cc555095b8ae645deb755d4acd"
     },
     {
       "path": "release-docs/LIMITATIONS.md",
@@ -898,22 +938,22 @@
     {
       "path": "release-docs/MAINTAINER-GUIDE.md",
       "size": 2618,
-      "sha256": "ea7394876ff92b6f837f1b24e7b8048e9e5c639ad377081abb46efffdc309327"
+      "sha256": "3b5e4571b77a49edb2644a9b418840d6a6ef6dcf25ae22db1b901427951cba0f"
     },
     {
       "path": "release-docs/PACKAGE-REFERENCE.md",
       "size": 1416,
-      "sha256": "932b937ecada72a27e9e4ecea934dbe9c1d5b9aad8a757e18738016f9d3a37c7"
+      "sha256": "fa992f6ec4a9339d2a3be846fe940c8e97c76cff9aaa88d9d24076664d450bd7"
     },
     {
       "path": "release-docs/PROVENANCE.md",
       "size": 976,
-      "sha256": "16904338084eeba2c0f4747f13553ef6696b5549ba6edab3d4c2b6ecad0edade"
+      "sha256": "942eaa07eec88e451121ea651b41d22af94c3df113a4b3e604757e3741efc1cf"
     },
     {
       "path": "release-docs/QUICK-START.md",
       "size": 8784,
-      "sha256": "77490576859df4db317bd228e9b7ca82e6c9a9c262bc36422a37b261fe2f4d24"
+      "sha256": "901330076496287f7ae42b2a1dc0670915ad5ee997bdcfc58f3c6cb405544c2e"
     },
     {
       "path": "release-docs/README.md",
@@ -922,18 +962,18 @@
     },
     {
       "path": "release-docs/ROOT-README.md",
-      "size": 462,
-      "sha256": "cfeb69000ebb20ea93fe1a8549b5848005c481646cd90c48a8e5b31207ab9112"
+      "size": 447,
+      "sha256": "a3b633e6cb075c19436d8c3abd06b09d02662940f38a06d43098e4775750ad4b"
     },
     {
       "path": "release-docs/SUPPORT.md",
       "size": 1891,
-      "sha256": "b1dbe26300a2cbf4b294cb5e8e829e2305b43a3ec34de56ae14d9613d66b176d"
+      "sha256": "f41604a97bddcd134fd8dd90d6d914fdb5a2b62421ebb9f015fbf80e92db47fe"
     },
     {
       "path": "release-docs/VALIDATION.md",
-      "size": 1357,
-      "sha256": "f9089ee34648f41ed3f1312c32646e5846d7014cbaa09e6c13ff75c2916e668a"
+      "size": 1550,
+      "sha256": "29d7c4078737beafc0a4b269273028897b3be0433dc8f3b96714db17642e8ec3"
     },
     {
       "path": "RELEASE-NOTES-v1.1.0.md",
@@ -971,9 +1011,19 @@
       "sha256": "3f4cd66b332f3f4d262b1ce1577f80ab3fb077efb9501d197705b85e777c4a97"
     },
     {
+      "path": "RELEASE-NOTES-v2.0.1.md",
+      "size": 795,
+      "sha256": "af9f4ec3fb0066c0b56695b3c0150358796946c5c1db4fd4577eebb71710efad"
+    },
+    {
+      "path": "RELEASE-NOTES-v2.0.5.md",
+      "size": 2644,
+      "sha256": "66166748247b1bc200807c94ed7b47b60668ac4c13c6de391931bc9db5e2fa93"
+    },
+    {
       "path": "RELEASE-NOTES.md",
-      "size": 2136,
-      "sha256": "3f4cd66b332f3f4d262b1ce1577f80ab3fb077efb9501d197705b85e777c4a97"
+      "size": 2644,
+      "sha256": "66166748247b1bc200807c94ed7b47b60668ac4c13c6de391931bc9db5e2fa93"
     },
     {
       "path": "releases/compact-cue-ccr2/TestForge-v2.0.0.zip",
@@ -2446,6 +2496,1466 @@
       "sha256": "b9d78802bb261a3ee5d47e68772afd13510570cd7e121b5647c50c09ca15d982"
     },
     {
+      "path": "releases/v2.0.1/.agents/plugins/marketplace.json",
+      "size": 395,
+      "sha256": "4e9356472ec76b80422abfda25971529900f8bc7fb7a8bca751d3bd0f06eceaa"
+    },
+    {
+      "path": "releases/v2.0.1/claude/software-verification-v2.0.1.zip",
+      "size": 104156,
+      "sha256": "da9f693e64cac694088e64153374cb7ae6efc835f09f938e0a2762245fecabdf"
+    },
+    {
+      "path": "releases/v2.0.1/claude/verification-reviewer-v2.0.1.zip",
+      "size": 22857,
+      "sha256": "e0f86d23040c780af665ac88158217dc3dd7e0531e9da4c5625e633a781c70f4"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/.codex-plugin/plugin.json",
+      "size": 2001,
+      "sha256": "1d39012db05cded6839bf93f9159282a78bc0d71d21558dbb453c3a4ab4df611"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/assets/testforge-answer-sheet-v1.1.1.svg",
+      "size": 1704,
+      "sha256": "58c5bc9e97ca2f4bac6b8f59ebe474a43763e5d743a1e05b2bf2570f9e560d64"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/assets/testforge-icon-v1.1.1.png",
+      "size": 144730,
+      "sha256": "f00f55d62c3fc332c160f84df8bfa2790ee6edd06f8f1d0ae0256e2421681693"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/assets/testforge-icon.png",
+      "size": 30392,
+      "sha256": "85725355c5c7ac1516a156d3cc37ca74e1dee314418bc300252d8436d0ce2ce6"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/assets/testforge-social-preview.png",
+      "size": 600421,
+      "sha256": "9eb81f699f7b8bfdfa4b6ec41cee2883563d1d8de79bed2298167b90c212ec12"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/LICENSE.md",
+      "size": 2770,
+      "sha256": "ed7874c404bbcf284cb8e3a10ffe2f4c13b0dffec6238215d2171df658fb124e"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/activation-examples.md",
+      "size": 949,
+      "sha256": "5b894ecfe69d30e1bf4d945162d9bf1eaa9032a5bbef4156c281047d28085b5d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/agents/openai.yaml",
+      "size": 302,
+      "sha256": "f589a459479ef53bce44ac7bf3f32f77d1a3eaf625f641f5f7de9147695eee47"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/ci/github-actions-node.yml",
+      "size": 371,
+      "sha256": "dc1aa5039958662bcc26276b21710a0b9d965a59d510ffc4586c73df582c9ca0"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/ci/github-actions-python.yml",
+      "size": 416,
+      "sha256": "c553873bb349a8117ff2d90d194aed3f365700cdd7b265f6ee12c3c396901460"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/schemas/finding.schema.json",
+      "size": 940,
+      "sha256": "957010afdf5f07c73600eb6a4945920507d89a65f0316a33d372256d924517d8"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/schemas/metered-verification-plan.schema.json",
+      "size": 2287,
+      "sha256": "5ace038f1f1766d5798ecdcd2edbf7c5687c1fa46427b4765b2452da760e9cbe"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/schemas/normalized-results.schema.json",
+      "size": 1212,
+      "sha256": "6c6b814387a9c4d1904ad2ab7b8dac27e8f017c58869b774ae983284f157076a"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/schemas/scenario.schema.json",
+      "size": 1095,
+      "sha256": "8c5c962078b8696adf1b2f3a063dc4badd3f11368998549d30b31f11af3159e6"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/schemas/verification-manifest.schema.json",
+      "size": 11669,
+      "sha256": "f2c736f80013536ea3efb021467335d9c82d54eff19eb8492bc75b2996016172"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/execution-record.json",
+      "size": 261,
+      "sha256": "5891ec0997c384712a7af882b2ae408dd72e5641938d87b754e500e0f40b294f"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/exploratory-charter.md",
+      "size": 400,
+      "sha256": "9595b177d6737907c2a368c028e639754b96ea36cee55f8d05b6b22764ae332d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/failure-triage.md",
+      "size": 462,
+      "sha256": "de959f3fc53d24e24c427e2d0fc28093724c227fcb840b5e715a3a099c71a34a"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/metered-verification-plan.json",
+      "size": 788,
+      "sha256": "4ca2744d5a000d478f1896b5e69e7d5a2caba0e5d0d36945132f99cb75ef815b"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/metered-verification-response.md",
+      "size": 3310,
+      "sha256": "4d7e1d712109519b840e140d39a018249db030920d74fed24c100d5c2974a972"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/residual-risk-ledger.md",
+      "size": 357,
+      "sha256": "4b785b71a5575623e9a7ec615aae63452d1f00e64933daca210e30e41075671c"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/risk-register.md",
+      "size": 428,
+      "sha256": "1ee52cdc230e2566c80980e495cdfe10572e3027dd06d36499b55d3c295a60ae"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/traceability-matrix.md",
+      "size": 314,
+      "sha256": "f410da235e3132da596db2f49cbb4b722a2a8043e305bb77617780403c4f02f2"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/verification-brief.md",
+      "size": 529,
+      "sha256": "e1dc1aace15d01d3d4899d0900e013593989844e324ea999ee13a94dcf5d2eb9"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/verification-manifest.json",
+      "size": 971,
+      "sha256": "bb1ebf5f3cc6adbcbd3039e7444515be76d8d1df833da4133db5a308c458adc3"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/assets/templates/verification-report.md",
+      "size": 577,
+      "sha256": "62ec2673fd6dc59798f11a6eb29a563425902384e0c16442b555f2ea294a4732"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/parser-edge-cases/demonstration.md",
+      "size": 1154,
+      "sha256": "79b9c312ac0beb5ad1db13e592471bb17b50478e84ef01fe57332474005d20b7"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/execution-record.json",
+      "size": 2377,
+      "sha256": "b75c17350eb9ddbe19a6b4453a8fda84ea0334e881be410cc5731b34f17593d9"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/normalized-results.json",
+      "size": 488,
+      "sha256": "c705e3c3601662efe5f902a342a00ca3022f3de811e188405b94b18e3fb37539"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/test_parser.py",
+      "size": 711,
+      "sha256": "9208da5701987e239da66fa915d1251752e14e1dc8b91efd01f996a36684b732"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/verification-manifest.json",
+      "size": 3507,
+      "sha256": "25464cfd9e022c6552fe4472c0e30b15dd00206ac6879763f565ed040cfc588c"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/verification-report.md",
+      "size": 1342,
+      "sha256": "9704e1cad7d7209de4be5cc4608ec6f3fed888835cd13553f0cdc94dc8d170e7"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/parser-edge-cases/input/__init__.py",
+      "size": 32,
+      "sha256": "26990ab1c2ae4084bd2a053ad1034d6b841a6bba672310ea18f8cb1465ff6768"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/parser-edge-cases/input/parser.py",
+      "size": 424,
+      "sha256": "6c093ed263999b34087b13f8808835ebdcc7d4fc338ac1b84507537ce1d524a4"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/parser-edge-cases/walkthrough.md",
+      "size": 622,
+      "sha256": "c56f5ad0f2119c71430bb3867cdab698be2faca5296ba2b3a8b03bba6ccf3cbf"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/pending-replacement/walkthrough.md",
+      "size": 5009,
+      "sha256": "ddb1981b0d211d7983b0c2ef3b26d45cd971219a58a18b1c4f5d3178e275d73d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/demonstration.md",
+      "size": 1121,
+      "sha256": "ee7f8468d3b58267d9ea7ae7c586c6146d1170e845951f131b05d9140bd86560"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/execution-record.json",
+      "size": 1590,
+      "sha256": "4f4dc1c8b1a0d2bfc123e1f19d8b97cb76616072a541019c71b9db324baa02e1"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/fix.patch",
+      "size": 182,
+      "sha256": "ac25b78e442fca77af45c010db3d78c40fdd7d7a95c7dd91d8c28e731ea97ec1"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/fixed/__init__.py",
+      "size": 55,
+      "sha256": "215a6c48237941a704a18aa26275c0f3f8a08daf101a29dfa3d4aeb74a3a9c46"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/fixed/reporting.py",
+      "size": 245,
+      "sha256": "763ecada5563d3071e504d0bde3d5ce23119533f175c2306133455a0a6bbd32d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/normalized-results.json",
+      "size": 493,
+      "sha256": "2a369ee9cbdf08392c2c184cf461ab38c31c42544dcc8c9084669b98fddb908f"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/post-fix-execution-record.json",
+      "size": 666,
+      "sha256": "b4c27688c7ee6a7f440f80259c7487da5ae713632a569d211d0c3134aabbcee7"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/test_date_filter.py",
+      "size": 724,
+      "sha256": "9f06d2369bc6c1555f21be0851933b9844fe8e4dc1c1aac91be7c1d50d5e6735"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/test_fixed_date_filter.py",
+      "size": 699,
+      "sha256": "930818616350f022d7e30ba7cf695efc9bf0ea6c7b22e1642542e4416c923312"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/verification-manifest.json",
+      "size": 3058,
+      "sha256": "2d05ecb10a9aebbe7f7ea72fab2329003332b2f4a8a9aa3f7a5723167c5ab775"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/expected/verification-report.md",
+      "size": 1242,
+      "sha256": "f102762d6e96b84237c4e69aff7b886adba9c95c48929a09d925ef4caf94e1a3"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/input/__init__.py",
+      "size": 35,
+      "sha256": "a1c8127a300481f6b0e58d0c1bb065e8a12890371ca31f4f0036d6a600f7d4d5"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/input/reporting.py",
+      "size": 297,
+      "sha256": "2f2c1428f625ba446a8c2186fd31bd86384da18422068b95a04193e528e3c0e0"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/input/test_existing.py",
+      "size": 380,
+      "sha256": "ce1a4750a22339c37746e22c6d90c97170ca3e8af59bea3d787cf6ad2d493f4d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/python-regression/walkthrough.md",
+      "size": 980,
+      "sha256": "099338f50dc2c9040b9088cdbfa6655cb76ea489d14752d487ce9354478ca752"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/typescript-api-change/demonstration.md",
+      "size": 1526,
+      "sha256": "8918aaf3cb32c9becec71de3921c3ddbe1374974cfa12093990249df9e3b00ee"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/typescript-api-change/expected/cancelSubscription.integration.test.ts",
+      "size": 1669,
+      "sha256": "da54677fc911097532f6c2aa884628fb8b5a020310a7489c574b30a0531305b0"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/typescript-api-change/expected/verification-manifest.json",
+      "size": 4397,
+      "sha256": "3e2576623477eae00a23c9e32ea1eba65dc69d50123530155e12c5788ad5634d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/typescript-api-change/expected/verification-report.md",
+      "size": 1522,
+      "sha256": "9e989c27cd189bf229623c6394fd209c27f6165d8db086759d9fd20078754116"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/typescript-api-change/input/package.json",
+      "size": 190,
+      "sha256": "ad82654146816ffc43a5e54605e0a9c9d5617e906641015fb1eb5ea35292d20c"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/typescript-api-change/input/requirement.md",
+      "size": 318,
+      "sha256": "c5baeed90136df1aff2c7f37a425d74a0fca00fdd296c58ea4e3a201178efdfa"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/typescript-api-change/input/src/subscriptionService.ts",
+      "size": 1215,
+      "sha256": "19adc36944add9a785eac1936f7d320338f296e1d2aaadb215a9d0d65ba1ea0f"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/typescript-api-change/input/tests/cancelSubscription.test.ts",
+      "size": 674,
+      "sha256": "50a846aa9cb9ba93f4b3fabec21b84414c53eb609c4258ff5fa91515baa29e5e"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/examples/typescript-api-change/walkthrough.md",
+      "size": 936,
+      "sha256": "8568661d5dc92f78d23f4571b0e15c885993cfda56c6ce0d9660a1fefc2b685b"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/fallback/intake-card.md",
+      "size": 543,
+      "sha256": "7f496d9a10aaeee805a60e1777a4337ad6f293532ede1c16d051128bc1695d70"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/fallback/master-prompt.md",
+      "size": 7590,
+      "sha256": "1be6ab9546ff40c9eb3537efa2a4793bd66baba4db53865437cfd39dbeeedbb6"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/fallback/output-templates.md",
+      "size": 785,
+      "sha256": "dba5c2a713a2cdcb0a328db9a7a41b41de3dc7ad90cbcba020bb187078978639"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/fallback/review-prompt.md",
+      "size": 2162,
+      "sha256": "3beb2a333f78210ee9acca41a4b226522bd2a1790d890f36cec00e9bdbc04f2d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/output-contract.md",
+      "size": 1918,
+      "sha256": "ba07edfaa5292b5b81ff70181c19e6d5341fd54939f91c161e8202f7e565a6d1"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/core/boundary-and-equivalence.md",
+      "size": 955,
+      "sha256": "455b2f606ad76b0a8d7e063507d348e9574b5201338c8c3c08cddfce09181cfd"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/core/evidence-records.md",
+      "size": 5664,
+      "sha256": "038548f3b29792bacbebd1a4479ecf461dd8b85845a7db2d580c4a36e5e9801a"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/core/metered-verification.md",
+      "size": 8280,
+      "sha256": "5fabca9045fa1155db5f60fdc913d6d71f9717d7804d35132c9b46c1b923ae5a"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/core/oracle-design.md",
+      "size": 1951,
+      "sha256": "bc772fccb596b49c9b4b1c9fe56fa0377bf75a697f11f1f43cb808a90363e6d8"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/core/release-assessment.md",
+      "size": 2642,
+      "sha256": "bef10656a5adc83268d4822f742854e45a5f898472afc6c75f88fb52272d9d73"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/core/risk-based-testing.md",
+      "size": 1728,
+      "sha256": "6e74815e26680111d8a7194ad8d64593454a94d8b8a8b1ecd4d0f9de218a30c4"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/core/state-transition-testing.md",
+      "size": 797,
+      "sha256": "227037dbf8cf9fb2d95e8ee4f9b262682d38378643787fd2dab1bd0e3b08d945"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/core/test-layer-selection.md",
+      "size": 1615,
+      "sha256": "ef5691c3849e664601f824be321da1a6f22d7d292bfcef4b58ae9346ff812b70"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/core/test-smells.md",
+      "size": 1222,
+      "sha256": "493568a4cb3feae487a9b9456d47c6500e4781b130ae42c6b65e7754a0b7585d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/reliability/concurrency-and-races.md",
+      "size": 3965,
+      "sha256": "ffc068e9b11026f8309bc9b3e49773a25cb94c47e80c3eb886d0b6d1fc6c9106"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/reliability/dependency-failure-modes.md",
+      "size": 748,
+      "sha256": "b57632c4188e7ea9f84eda2078efc33368abe1e61eabc56d47fbb8c9d13297aa"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/reliability/observability-verification.md",
+      "size": 625,
+      "sha256": "b1fe93d1c67c579b457f973a26c84911cc99c5caddebdd1f7c0e06a41ffe6dd8"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/reliability/retries-idempotency-timeouts.md",
+      "size": 778,
+      "sha256": "dfd2c4164f7cbd74f84776f695da43479c8934ae22702057df70c6899e468cdb"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/security/authorization-testing.md",
+      "size": 669,
+      "sha256": "f65d58465c53fc64e59650bd744ee87dec435efec1c0cdcdaf0c01c298ea3376"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/security/input-and-parser-security.md",
+      "size": 523,
+      "sha256": "82ada5f47330260a8a0820013d5f75aa5eb8e1de401e8e2408d7c8365a601681"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/security/safe-testing-boundaries.md",
+      "size": 768,
+      "sha256": "eaba06a902822c672af3a55915ef5d9650aa9dd4f1f43cf93be79a4d926e27ac"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/security/secrets-and-config-review.md",
+      "size": 529,
+      "sha256": "36add90a748d545ae1276ad8007dd4f3cc3f4189cc9550dc6abea3d79c5c5c96"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/specialized/agent-research-workflows.md",
+      "size": 4416,
+      "sha256": "fea84b039299d93f2f59104455f5ee3f4b3cc6c14cd84e62000955ba458ca6cd"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/specialized/contract-testing.md",
+      "size": 512,
+      "sha256": "bbb3cb8ccdd135a14136af3d9649634560dce62c1501961fa335222274a8de5f"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/specialized/customer-journeys.md",
+      "size": 4700,
+      "sha256": "bf9d6a9413bbcdfd8d9244a54572583b77e16729565c63457c1df9050f0ca3e3"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/specialized/domain-oracles.md",
+      "size": 5717,
+      "sha256": "6682287ee9a3799594c269521fce57e791548d6c6d71187f5b2415bc832ceaa6"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/specialized/migration-testing.md",
+      "size": 508,
+      "sha256": "681875be0a4910ee1cfd8747f7dd391f48c55c29026c6b1fb59aa9eaf3001e2c"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/specialized/parser-and-compiler-testing.md",
+      "size": 660,
+      "sha256": "60161d47ffa95241b43d035b6c588548a73fe1773cb74f1c2996b5041b91431f"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/specialized/property-based-testing.md",
+      "size": 596,
+      "sha256": "648b1e5440c6a639cdf2ccaa60a872d84c666332353e2b1fb7c851a684060004"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/stacks/generic-adapter.md",
+      "size": 689,
+      "sha256": "5aca6159f4e73277d2895dea3ec6b9843f1f9f74e6ae79585331464f2be1b8a8"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/stacks/python-pytest.md",
+      "size": 684,
+      "sha256": "4e0fd68fe34648dd3224cfc42f3cd8bbfa66b7de46c025614d6c2f9956afc7e9"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/references/stacks/typescript-vitest-jest.md",
+      "size": 881,
+      "sha256": "eccd25b5d3f96c67b0d5668e2912272c811496108ea9324f3c8620e6da2d9461"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/assemble_report.py",
+      "size": 3845,
+      "sha256": "340741206621b91c41d42fcd39d35b32424e7a64342ce28fa95345621b9bd759"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/assess_metered_verification.py",
+      "size": 9244,
+      "sha256": "32fea456367754fdbe81a2afe138528a671624b10d25bfd76552c6e5196bfc96"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/capture_command.py",
+      "size": 2454,
+      "sha256": "2c65a44c7d9fb298e8126fffcd78ccff8c8b138e78a6f00bb44cfce715c8b9e2"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/common/__init__.py",
+      "size": 74,
+      "sha256": "e29efe317da7e746892083a5918fa21076e7f1a1cbacfcc752552663cda5ffc8"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/common/command_result.py",
+      "size": 546,
+      "sha256": "c6ee9db9175ab18087bdbbc34b54e291d15fce245c462e30d8fcecd44b9c76a2"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/common/filesystem.py",
+      "size": 2095,
+      "sha256": "822c21c4f60f50d4e709249fbd74b67a61d2aab51a16785787147bbd3bbc47eb"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/detect_test_stack.py",
+      "size": 4073,
+      "sha256": "206c85e2f81edc37dffbb219a9eabfb320199f3b19f9ed44989cd211fb019717"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/inspect_repo.py",
+      "size": 3967,
+      "sha256": "7eb04aa787b41dd5095399441dab95edc5232d4b9bfb6f989633a56024d17410"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/normalize_test_results.py",
+      "size": 8841,
+      "sha256": "966a2fd337218752e228d02f3ef4f58038d2188064b897a805362f9bc68aaf7a"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/scan_test_smells.py",
+      "size": 2999,
+      "sha256": "5f63e0ba814b7a2da8bd11abae6dbd394903579ca6560ba77d4a451a335d23eb"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/summarize_diff.py",
+      "size": 3144,
+      "sha256": "99826e53b2ddbdafc568475c527c7c19ae9511539ca09742e46859a45f099dc0"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/validate_eval_suite.py",
+      "size": 1373,
+      "sha256": "99883297ea16a400c681f8fcfa297c6d1bf1cc8ad38b8031f44b73d20969b304"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/validate_manifest.py",
+      "size": 23555,
+      "sha256": "1d76d13bc37ffc9b974f9ba5569edce66eca70f7795eea8670deca2c2e6d3951"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/scripts/validate_traceability.py",
+      "size": 4505,
+      "sha256": "ee2fa93ce42aa4e6829e7f9e7ab68f2883d2f07811793971e9401c9fc5e4b8c7"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/software-verification/SKILL.md",
+      "size": 16315,
+      "sha256": "dd56282bac220fd003d85758ec39c4aed5c583a27775669a8f96e482dd32b27e"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/adversarial-checks.md",
+      "size": 1145,
+      "sha256": "325b3079dc7ea8891d8caf52bb76fa030939da14709ab7773b8bcb384f606c42"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/agents/openai.yaml",
+      "size": 273,
+      "sha256": "e19bd805caf018a48672e986185b9199846560675b4b35a83b2dd75e0d7c98a5"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/cold-read-review.md",
+      "size": 2521,
+      "sha256": "ace870f684c52cd4846c189d793f9fba6c51a9642bc636017ddc40bcf4148e1d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/customer-journeys.md",
+      "size": 6254,
+      "sha256": "efcfdec5a69210f99bd4860b57c7894f78f5f63a5c4f5f5d8dc8ff23ad8a6422"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/domain-oracles.md",
+      "size": 5757,
+      "sha256": "57f77b76c92d146d9de74a4e0726ad01267ed3cc33ff5663878af66d9c75244f"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/evidence-records.md",
+      "size": 4072,
+      "sha256": "fad443f43813f845d26a0cb918283b712f49e3d1892d71880dc79db8557d781d"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/review-rubric.md",
+      "size": 2068,
+      "sha256": "5c86296e29f9ff03992b2205ee32a44b1da19825323676c6353258cbbe8e16cf"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/scripts/common/__init__.py",
+      "size": 74,
+      "sha256": "e29efe317da7e746892083a5918fa21076e7f1a1cbacfcc752552663cda5ffc8"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/scripts/common/command_result.py",
+      "size": 546,
+      "sha256": "c6ee9db9175ab18087bdbbc34b54e291d15fce245c462e30d8fcecd44b9c76a2"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/scripts/common/filesystem.py",
+      "size": 2095,
+      "sha256": "822c21c4f60f50d4e709249fbd74b67a61d2aab51a16785787147bbd3bbc47eb"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/scripts/validate_manifest.py",
+      "size": 23555,
+      "sha256": "1d76d13bc37ffc9b974f9ba5569edce66eca70f7795eea8670deca2c2e6d3951"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/scripts/validate_traceability.py",
+      "size": 4505,
+      "sha256": "ee2fa93ce42aa4e6829e7f9e7ab68f2883d2f07811793971e9401c9fc5e4b8c7"
+    },
+    {
+      "path": "releases/v2.0.1/codex/testforge/skills/verification-reviewer/SKILL.md",
+      "size": 5229,
+      "sha256": "8c058059f83d1b22f8f38cbe20023497d91c0029a6828c5d8610f83892642f6e"
+    },
+    {
+      "path": "releases/v2.0.1/description-custody.json",
+      "size": 299,
+      "sha256": "ab2e3aad1bb0d66f8580b25241b5646c6980d913f52ad994d9a57c4820b75287"
+    },
+    {
+      "path": "releases/v2.0.1/docs/CAPABILITIES.md",
+      "size": 1093,
+      "sha256": "cd2c64f84b2dd1e2acfe9b6fe1366436741b22154ba41da7c64f6a288c421bf0"
+    },
+    {
+      "path": "releases/v2.0.1/docs/DESCRIPTION-CUSTODY.md",
+      "size": 645,
+      "sha256": "69c4a2428bbbf3bdd18434c5adbfe484b5a58e9fb4a9e5b483d975dedaaf2a05"
+    },
+    {
+      "path": "releases/v2.0.1/docs/HOST-EVIDENCE-BOUNDARY.md",
+      "size": 1489,
+      "sha256": "3ae3a91e0e7e480e699d12559d331e9b889db976ed170dd6e9efefe5b040c9b7"
+    },
+    {
+      "path": "releases/v2.0.1/docs/INSTALL-CLAUDE.md",
+      "size": 2188,
+      "sha256": "a4d155e079ede5045f60d1bd2bb3e293c54bfacec01bbe1addb9c784248c17ac"
+    },
+    {
+      "path": "releases/v2.0.1/docs/INSTALL-CODEX.md",
+      "size": 2809,
+      "sha256": "c834a73d22948b514b1c67b4e993b20447799856a2db332c5530e42f7a22b86c"
+    },
+    {
+      "path": "releases/v2.0.1/docs/LIMITATIONS.md",
+      "size": 1140,
+      "sha256": "caea704ad7b697c68791d3ee635ba7675215abd6d1cd0723d3d086ae742eed5a"
+    },
+    {
+      "path": "releases/v2.0.1/docs/MAINTAINER-GUIDE.md",
+      "size": 2538,
+      "sha256": "d7d18ae8231bc0512ecd8c5f3b60cca472c3c03ae1563c210085725106ee8037"
+    },
+    {
+      "path": "releases/v2.0.1/docs/PACKAGE-REFERENCE.md",
+      "size": 1336,
+      "sha256": "47d538a9385a66b3dea38552a81b0de2dea45baf0c5a0ae4f17ac9f74dfdc106"
+    },
+    {
+      "path": "releases/v2.0.1/docs/PROVENANCE.md",
+      "size": 928,
+      "sha256": "7484389adbaf4f79faa6ea24a759533a20550529396a40d89bb4f644c2d8f7af"
+    },
+    {
+      "path": "releases/v2.0.1/docs/QUICK-START.md",
+      "size": 8784,
+      "sha256": "3859ddd2895f1fc26656d5c0553f96f562fca6e7df5215e072067c0689eb267f"
+    },
+    {
+      "path": "releases/v2.0.1/docs/README.md",
+      "size": 1145,
+      "sha256": "5e84ccd0c591efcbf95a2b40b96192514438d12b2bb25a33f5a2c65e1e06706d"
+    },
+    {
+      "path": "releases/v2.0.1/docs/SUPPORT.md",
+      "size": 1843,
+      "sha256": "04d3081f0d2c09babc186710219f87c2c9b0e7f4f980f6cc0c78027ae00bed2c"
+    },
+    {
+      "path": "releases/v2.0.1/docs/VALIDATION.md",
+      "size": 1341,
+      "sha256": "4499dd0a1f8577f348a6bb1ea60507abe00cf36e3f9f7fa8b27812c6a34c16cd"
+    },
+    {
+      "path": "releases/v2.0.1/LICENSE.md",
+      "size": 2770,
+      "sha256": "ed7874c404bbcf284cb8e3a10ffe2f4c13b0dffec6238215d2171df658fb124e"
+    },
+    {
+      "path": "releases/v2.0.1/manifest.json",
+      "size": 24149,
+      "sha256": "379240bb99daa643cef3b52ad60f2f24f219c0d5b502338be4e7a658f34f0c2c"
+    },
+    {
+      "path": "releases/v2.0.1/package-receipt.json",
+      "size": 751,
+      "sha256": "f80f9ac0f06708a656c7f58c6adef90a4eb816dd01513da9f3cc5978ceb71218"
+    },
+    {
+      "path": "releases/v2.0.1/README.md",
+      "size": 462,
+      "sha256": "8625f13ee0a3e24ec22dcd502e6a5b1d1168dcee1c181d89edc67e9c7069bb29"
+    },
+    {
+      "path": "releases/v2.0.1/receipt.json",
+      "size": 283,
+      "sha256": "0544cbfa9a395754dc1e53cd63ec1e43f438ed81191ed44dd3e96cc407760f61"
+    },
+    {
+      "path": "releases/v2.0.1/TestForge-v2.0.1.zip",
+      "size": 1064909,
+      "sha256": "a79b0bf53a3a178013ecb1eaa4c7bfa6f58c5e811c155d43d24a45358c0acb46"
+    },
+    {
+      "path": "releases/v2.0.1/TestForge-v2.0.1.zip.sha256",
+      "size": 87,
+      "sha256": "b110b61a6968ef3f1f3ee7aa74726e3d139b75552758c9c484e6593ae240fe95"
+    },
+    {
+      "path": "releases/v2.0.1/tools/verify_release.py",
+      "size": 11270,
+      "sha256": "7820ca460a19ff344ef3f7088f3edca558f0e9dd4bb9d8e2be3405709e6ad8b8"
+    },
+    {
+      "path": "releases/v2.0.1/verification-report.json",
+      "size": 276,
+      "sha256": "d971ec2e07ad08f5238263e13b3b81d27e0080951bea8958218ba049dafe89b4"
+    },
+    {
+      "path": "releases/v2.0.5/.agents/plugins/marketplace.json",
+      "size": 395,
+      "sha256": "4e9356472ec76b80422abfda25971529900f8bc7fb7a8bca751d3bd0f06eceaa"
+    },
+    {
+      "path": "releases/v2.0.5/claude/software-verification-v2.0.5.zip",
+      "size": 101478,
+      "sha256": "192ef21cf40c1cfe1ee01b6ae00e9fee65f671e5fa48ecca0c0cf7ce044c190d"
+    },
+    {
+      "path": "releases/v2.0.5/claude/verification-reviewer-v2.0.5.zip",
+      "size": 23037,
+      "sha256": "d988325df27da1e4788c75ac7dc987fd11450c95affde368a3ad4463aab7b033"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/.codex-plugin/plugin.json",
+      "size": 1992,
+      "sha256": "9a6217c5ce1ccc96540f1314ca710ef35c487d45271486fe367488cb5bd6f405"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/assets/testforge-answer-sheet-v1.1.1.svg",
+      "size": 1704,
+      "sha256": "58c5bc9e97ca2f4bac6b8f59ebe474a43763e5d743a1e05b2bf2570f9e560d64"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/assets/testforge-icon-v1.1.1.png",
+      "size": 144730,
+      "sha256": "f00f55d62c3fc332c160f84df8bfa2790ee6edd06f8f1d0ae0256e2421681693"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/assets/testforge-icon.png",
+      "size": 30392,
+      "sha256": "85725355c5c7ac1516a156d3cc37ca74e1dee314418bc300252d8436d0ce2ce6"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/assets/testforge-social-preview.png",
+      "size": 600421,
+      "sha256": "9eb81f699f7b8bfdfa4b6ec41cee2883563d1d8de79bed2298167b90c212ec12"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/LICENSE.md",
+      "size": 2770,
+      "sha256": "ed7874c404bbcf284cb8e3a10ffe2f4c13b0dffec6238215d2171df658fb124e"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/activation-examples.md",
+      "size": 1164,
+      "sha256": "99e5e59face12c91633a7926e2a49958077803ddaf3c0e99dedfc040350aebb1"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/agents/openai.yaml",
+      "size": 302,
+      "sha256": "f589a459479ef53bce44ac7bf3f32f77d1a3eaf625f641f5f7de9147695eee47"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/ci/github-actions-node.yml",
+      "size": 371,
+      "sha256": "dc1aa5039958662bcc26276b21710a0b9d965a59d510ffc4586c73df582c9ca0"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/ci/github-actions-python.yml",
+      "size": 416,
+      "sha256": "c553873bb349a8117ff2d90d194aed3f365700cdd7b265f6ee12c3c396901460"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/schemas/finding.schema.json",
+      "size": 940,
+      "sha256": "957010afdf5f07c73600eb6a4945920507d89a65f0316a33d372256d924517d8"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/schemas/metered-verification-plan.schema.json",
+      "size": 2287,
+      "sha256": "5ace038f1f1766d5798ecdcd2edbf7c5687c1fa46427b4765b2452da760e9cbe"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/schemas/normalized-results.schema.json",
+      "size": 1212,
+      "sha256": "6c6b814387a9c4d1904ad2ab7b8dac27e8f017c58869b774ae983284f157076a"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/schemas/scenario.schema.json",
+      "size": 1095,
+      "sha256": "8c5c962078b8696adf1b2f3a063dc4badd3f11368998549d30b31f11af3159e6"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/schemas/verification-manifest.schema.json",
+      "size": 11669,
+      "sha256": "f2c736f80013536ea3efb021467335d9c82d54eff19eb8492bc75b2996016172"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/execution-record.json",
+      "size": 261,
+      "sha256": "5891ec0997c384712a7af882b2ae408dd72e5641938d87b754e500e0f40b294f"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/exploratory-charter.md",
+      "size": 400,
+      "sha256": "9595b177d6737907c2a368c028e639754b96ea36cee55f8d05b6b22764ae332d"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/failure-triage.md",
+      "size": 462,
+      "sha256": "de959f3fc53d24e24c427e2d0fc28093724c227fcb840b5e715a3a099c71a34a"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/metered-verification-plan.json",
+      "size": 788,
+      "sha256": "4ca2744d5a000d478f1896b5e69e7d5a2caba0e5d0d36945132f99cb75ef815b"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/metered-verification-response.md",
+      "size": 3310,
+      "sha256": "4d7e1d712109519b840e140d39a018249db030920d74fed24c100d5c2974a972"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/residual-risk-ledger.md",
+      "size": 357,
+      "sha256": "4b785b71a5575623e9a7ec615aae63452d1f00e64933daca210e30e41075671c"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/risk-register.md",
+      "size": 428,
+      "sha256": "1ee52cdc230e2566c80980e495cdfe10572e3027dd06d36499b55d3c295a60ae"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/traceability-matrix.md",
+      "size": 314,
+      "sha256": "f410da235e3132da596db2f49cbb4b722a2a8043e305bb77617780403c4f02f2"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/verification-brief.md",
+      "size": 529,
+      "sha256": "e1dc1aace15d01d3d4899d0900e013593989844e324ea999ee13a94dcf5d2eb9"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/verification-manifest.json",
+      "size": 971,
+      "sha256": "bb1ebf5f3cc6adbcbd3039e7444515be76d8d1df833da4133db5a308c458adc3"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/assets/templates/verification-report.md",
+      "size": 577,
+      "sha256": "62ec2673fd6dc59798f11a6eb29a563425902384e0c16442b555f2ea294a4732"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/parser-edge-cases/demonstration.md",
+      "size": 1154,
+      "sha256": "79b9c312ac0beb5ad1db13e592471bb17b50478e84ef01fe57332474005d20b7"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/execution-record.json",
+      "size": 2377,
+      "sha256": "b75c17350eb9ddbe19a6b4453a8fda84ea0334e881be410cc5731b34f17593d9"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/normalized-results.json",
+      "size": 488,
+      "sha256": "c705e3c3601662efe5f902a342a00ca3022f3de811e188405b94b18e3fb37539"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/test_parser.py",
+      "size": 711,
+      "sha256": "9208da5701987e239da66fa915d1251752e14e1dc8b91efd01f996a36684b732"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/verification-manifest.json",
+      "size": 3507,
+      "sha256": "25464cfd9e022c6552fe4472c0e30b15dd00206ac6879763f565ed040cfc588c"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/parser-edge-cases/expected/verification-report.md",
+      "size": 1342,
+      "sha256": "9704e1cad7d7209de4be5cc4608ec6f3fed888835cd13553f0cdc94dc8d170e7"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/parser-edge-cases/input/__init__.py",
+      "size": 32,
+      "sha256": "26990ab1c2ae4084bd2a053ad1034d6b841a6bba672310ea18f8cb1465ff6768"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/parser-edge-cases/input/parser.py",
+      "size": 424,
+      "sha256": "6c093ed263999b34087b13f8808835ebdcc7d4fc338ac1b84507537ce1d524a4"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/parser-edge-cases/walkthrough.md",
+      "size": 622,
+      "sha256": "c56f5ad0f2119c71430bb3867cdab698be2faca5296ba2b3a8b03bba6ccf3cbf"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/pending-replacement/walkthrough.md",
+      "size": 5009,
+      "sha256": "ddb1981b0d211d7983b0c2ef3b26d45cd971219a58a18b1c4f5d3178e275d73d"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/demonstration.md",
+      "size": 1121,
+      "sha256": "ee7f8468d3b58267d9ea7ae7c586c6146d1170e845951f131b05d9140bd86560"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/execution-record.json",
+      "size": 1590,
+      "sha256": "4f4dc1c8b1a0d2bfc123e1f19d8b97cb76616072a541019c71b9db324baa02e1"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/fix.patch",
+      "size": 182,
+      "sha256": "ac25b78e442fca77af45c010db3d78c40fdd7d7a95c7dd91d8c28e731ea97ec1"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/fixed/__init__.py",
+      "size": 55,
+      "sha256": "215a6c48237941a704a18aa26275c0f3f8a08daf101a29dfa3d4aeb74a3a9c46"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/fixed/reporting.py",
+      "size": 245,
+      "sha256": "763ecada5563d3071e504d0bde3d5ce23119533f175c2306133455a0a6bbd32d"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/normalized-results.json",
+      "size": 493,
+      "sha256": "2a369ee9cbdf08392c2c184cf461ab38c31c42544dcc8c9084669b98fddb908f"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/post-fix-execution-record.json",
+      "size": 666,
+      "sha256": "b4c27688c7ee6a7f440f80259c7487da5ae713632a569d211d0c3134aabbcee7"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/test_date_filter.py",
+      "size": 724,
+      "sha256": "9f06d2369bc6c1555f21be0851933b9844fe8e4dc1c1aac91be7c1d50d5e6735"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/test_fixed_date_filter.py",
+      "size": 699,
+      "sha256": "930818616350f022d7e30ba7cf695efc9bf0ea6c7b22e1642542e4416c923312"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/verification-manifest.json",
+      "size": 3058,
+      "sha256": "2d05ecb10a9aebbe7f7ea72fab2329003332b2f4a8a9aa3f7a5723167c5ab775"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/expected/verification-report.md",
+      "size": 1242,
+      "sha256": "f102762d6e96b84237c4e69aff7b886adba9c95c48929a09d925ef4caf94e1a3"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/input/__init__.py",
+      "size": 35,
+      "sha256": "a1c8127a300481f6b0e58d0c1bb065e8a12890371ca31f4f0036d6a600f7d4d5"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/input/reporting.py",
+      "size": 297,
+      "sha256": "2f2c1428f625ba446a8c2186fd31bd86384da18422068b95a04193e528e3c0e0"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/input/test_existing.py",
+      "size": 380,
+      "sha256": "ce1a4750a22339c37746e22c6d90c97170ca3e8af59bea3d787cf6ad2d493f4d"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/python-regression/walkthrough.md",
+      "size": 980,
+      "sha256": "099338f50dc2c9040b9088cdbfa6655cb76ea489d14752d487ce9354478ca752"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/typescript-api-change/demonstration.md",
+      "size": 1526,
+      "sha256": "8918aaf3cb32c9becec71de3921c3ddbe1374974cfa12093990249df9e3b00ee"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/typescript-api-change/expected/cancelSubscription.integration.test.ts",
+      "size": 1669,
+      "sha256": "da54677fc911097532f6c2aa884628fb8b5a020310a7489c574b30a0531305b0"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/typescript-api-change/expected/verification-manifest.json",
+      "size": 4397,
+      "sha256": "3e2576623477eae00a23c9e32ea1eba65dc69d50123530155e12c5788ad5634d"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/typescript-api-change/expected/verification-report.md",
+      "size": 1522,
+      "sha256": "9e989c27cd189bf229623c6394fd209c27f6165d8db086759d9fd20078754116"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/typescript-api-change/input/package.json",
+      "size": 190,
+      "sha256": "ad82654146816ffc43a5e54605e0a9c9d5617e906641015fb1eb5ea35292d20c"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/typescript-api-change/input/requirement.md",
+      "size": 318,
+      "sha256": "c5baeed90136df1aff2c7f37a425d74a0fca00fdd296c58ea4e3a201178efdfa"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/typescript-api-change/input/src/subscriptionService.ts",
+      "size": 1215,
+      "sha256": "19adc36944add9a785eac1936f7d320338f296e1d2aaadb215a9d0d65ba1ea0f"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/typescript-api-change/input/tests/cancelSubscription.test.ts",
+      "size": 674,
+      "sha256": "50a846aa9cb9ba93f4b3fabec21b84414c53eb609c4258ff5fa91515baa29e5e"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/examples/typescript-api-change/walkthrough.md",
+      "size": 936,
+      "sha256": "8568661d5dc92f78d23f4571b0e15c885993cfda56c6ce0d9660a1fefc2b685b"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/fallback/intake-card.md",
+      "size": 543,
+      "sha256": "7f496d9a10aaeee805a60e1777a4337ad6f293532ede1c16d051128bc1695d70"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/fallback/master-prompt.md",
+      "size": 7930,
+      "sha256": "b98739d099930cf00c7f75720cf33ff08b6c0b7d8da7ad7d9c46a7c5b7f05df8"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/fallback/output-templates.md",
+      "size": 785,
+      "sha256": "dba5c2a713a2cdcb0a328db9a7a41b41de3dc7ad90cbcba020bb187078978639"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/fallback/review-prompt.md",
+      "size": 2162,
+      "sha256": "3beb2a333f78210ee9acca41a4b226522bd2a1790d890f36cec00e9bdbc04f2d"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/output-contract.md",
+      "size": 1918,
+      "sha256": "ba07edfaa5292b5b81ff70181c19e6d5341fd54939f91c161e8202f7e565a6d1"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/core/boundary-and-equivalence.md",
+      "size": 955,
+      "sha256": "455b2f606ad76b0a8d7e063507d348e9574b5201338c8c3c08cddfce09181cfd"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/core/evidence-records.md",
+      "size": 5664,
+      "sha256": "038548f3b29792bacbebd1a4479ecf461dd8b85845a7db2d580c4a36e5e9801a"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/core/metered-verification.md",
+      "size": 8280,
+      "sha256": "5fabca9045fa1155db5f60fdc913d6d71f9717d7804d35132c9b46c1b923ae5a"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/core/oracle-design.md",
+      "size": 2217,
+      "sha256": "e1a4f221a04eaea34debc7add2bb463adbf337b32998f69b34bd34311470e4a6"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/core/release-assessment.md",
+      "size": 2642,
+      "sha256": "bef10656a5adc83268d4822f742854e45a5f898472afc6c75f88fb52272d9d73"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/core/risk-based-testing.md",
+      "size": 1728,
+      "sha256": "6e74815e26680111d8a7194ad8d64593454a94d8b8a8b1ecd4d0f9de218a30c4"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/core/state-transition-testing.md",
+      "size": 797,
+      "sha256": "227037dbf8cf9fb2d95e8ee4f9b262682d38378643787fd2dab1bd0e3b08d945"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/core/test-layer-selection.md",
+      "size": 1615,
+      "sha256": "ef5691c3849e664601f824be321da1a6f22d7d292bfcef4b58ae9346ff812b70"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/core/test-smells.md",
+      "size": 1222,
+      "sha256": "493568a4cb3feae487a9b9456d47c6500e4781b130ae42c6b65e7754a0b7585d"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/reliability/concurrency-and-races.md",
+      "size": 3965,
+      "sha256": "ffc068e9b11026f8309bc9b3e49773a25cb94c47e80c3eb886d0b6d1fc6c9106"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/reliability/dependency-failure-modes.md",
+      "size": 748,
+      "sha256": "b57632c4188e7ea9f84eda2078efc33368abe1e61eabc56d47fbb8c9d13297aa"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/reliability/observability-verification.md",
+      "size": 625,
+      "sha256": "b1fe93d1c67c579b457f973a26c84911cc99c5caddebdd1f7c0e06a41ffe6dd8"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/reliability/retries-idempotency-timeouts.md",
+      "size": 778,
+      "sha256": "dfd2c4164f7cbd74f84776f695da43479c8934ae22702057df70c6899e468cdb"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/security/authorization-testing.md",
+      "size": 669,
+      "sha256": "f65d58465c53fc64e59650bd744ee87dec435efec1c0cdcdaf0c01c298ea3376"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/security/input-and-parser-security.md",
+      "size": 523,
+      "sha256": "82ada5f47330260a8a0820013d5f75aa5eb8e1de401e8e2408d7c8365a601681"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/security/safe-testing-boundaries.md",
+      "size": 768,
+      "sha256": "eaba06a902822c672af3a55915ef5d9650aa9dd4f1f43cf93be79a4d926e27ac"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/security/secrets-and-config-review.md",
+      "size": 529,
+      "sha256": "36add90a748d545ae1276ad8007dd4f3cc3f4189cc9550dc6abea3d79c5c5c96"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/specialized/agent-research-workflows.md",
+      "size": 4363,
+      "sha256": "d9b994bf845165e1e16bc35ac7c5d2e49dbcf939228b3ef8cae593e233e9bd56"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/specialized/contract-testing.md",
+      "size": 512,
+      "sha256": "bbb3cb8ccdd135a14136af3d9649634560dce62c1501961fa335222274a8de5f"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/specialized/customer-journeys.md",
+      "size": 4700,
+      "sha256": "bf9d6a9413bbcdfd8d9244a54572583b77e16729565c63457c1df9050f0ca3e3"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/specialized/domain-oracles.md",
+      "size": 5717,
+      "sha256": "6682287ee9a3799594c269521fce57e791548d6c6d71187f5b2415bc832ceaa6"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/specialized/migration-testing.md",
+      "size": 508,
+      "sha256": "681875be0a4910ee1cfd8747f7dd391f48c55c29026c6b1fb59aa9eaf3001e2c"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/specialized/parser-and-compiler-testing.md",
+      "size": 660,
+      "sha256": "60161d47ffa95241b43d035b6c588548a73fe1773cb74f1c2996b5041b91431f"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/specialized/property-based-testing.md",
+      "size": 596,
+      "sha256": "648b1e5440c6a639cdf2ccaa60a872d84c666332353e2b1fb7c851a684060004"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/stacks/generic-adapter.md",
+      "size": 689,
+      "sha256": "5aca6159f4e73277d2895dea3ec6b9843f1f9f74e6ae79585331464f2be1b8a8"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/stacks/python-pytest.md",
+      "size": 684,
+      "sha256": "4e0fd68fe34648dd3224cfc42f3cd8bbfa66b7de46c025614d6c2f9956afc7e9"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/references/stacks/typescript-vitest-jest.md",
+      "size": 881,
+      "sha256": "eccd25b5d3f96c67b0d5668e2912272c811496108ea9324f3c8620e6da2d9461"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/assemble_report.py",
+      "size": 3845,
+      "sha256": "340741206621b91c41d42fcd39d35b32424e7a64342ce28fa95345621b9bd759"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/assess_metered_verification.py",
+      "size": 9244,
+      "sha256": "32fea456367754fdbe81a2afe138528a671624b10d25bfd76552c6e5196bfc96"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/capture_command.py",
+      "size": 2454,
+      "sha256": "2c65a44c7d9fb298e8126fffcd78ccff8c8b138e78a6f00bb44cfce715c8b9e2"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/common/__init__.py",
+      "size": 74,
+      "sha256": "e29efe317da7e746892083a5918fa21076e7f1a1cbacfcc752552663cda5ffc8"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/common/command_result.py",
+      "size": 546,
+      "sha256": "c6ee9db9175ab18087bdbbc34b54e291d15fce245c462e30d8fcecd44b9c76a2"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/common/filesystem.py",
+      "size": 2095,
+      "sha256": "822c21c4f60f50d4e709249fbd74b67a61d2aab51a16785787147bbd3bbc47eb"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/detect_test_stack.py",
+      "size": 4073,
+      "sha256": "206c85e2f81edc37dffbb219a9eabfb320199f3b19f9ed44989cd211fb019717"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/inspect_repo.py",
+      "size": 3967,
+      "sha256": "7eb04aa787b41dd5095399441dab95edc5232d4b9bfb6f989633a56024d17410"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/normalize_test_results.py",
+      "size": 8841,
+      "sha256": "966a2fd337218752e228d02f3ef4f58038d2188064b897a805362f9bc68aaf7a"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/scan_test_smells.py",
+      "size": 2999,
+      "sha256": "5f63e0ba814b7a2da8bd11abae6dbd394903579ca6560ba77d4a451a335d23eb"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/summarize_diff.py",
+      "size": 3144,
+      "sha256": "99826e53b2ddbdafc568475c527c7c19ae9511539ca09742e46859a45f099dc0"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/validate_eval_suite.py",
+      "size": 1373,
+      "sha256": "99883297ea16a400c681f8fcfa297c6d1bf1cc8ad38b8031f44b73d20969b304"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/validate_manifest.py",
+      "size": 23555,
+      "sha256": "1d76d13bc37ffc9b974f9ba5569edce66eca70f7795eea8670deca2c2e6d3951"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/scripts/validate_traceability.py",
+      "size": 4505,
+      "sha256": "ee2fa93ce42aa4e6829e7f9e7ab68f2883d2f07811793971e9401c9fc5e4b8c7"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/software-verification/SKILL.md",
+      "size": 7234,
+      "sha256": "8937218f4bea61b2d18ad9913c35dbeb6c3a4640702daa886e9322d9279b76ee"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/adversarial-checks.md",
+      "size": 1359,
+      "sha256": "43ee1c028775c26206fd8695874ccdee1db5c012d978f861f5d1fda373db5d25"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/agents/openai.yaml",
+      "size": 273,
+      "sha256": "e19bd805caf018a48672e986185b9199846560675b4b35a83b2dd75e0d7c98a5"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/cold-read-review.md",
+      "size": 2521,
+      "sha256": "ace870f684c52cd4846c189d793f9fba6c51a9642bc636017ddc40bcf4148e1d"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/customer-journeys.md",
+      "size": 6254,
+      "sha256": "efcfdec5a69210f99bd4860b57c7894f78f5f63a5c4f5f5d8dc8ff23ad8a6422"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/domain-oracles.md",
+      "size": 5757,
+      "sha256": "57f77b76c92d146d9de74a4e0726ad01267ed3cc33ff5663878af66d9c75244f"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/evidence-records.md",
+      "size": 4072,
+      "sha256": "fad443f43813f845d26a0cb918283b712f49e3d1892d71880dc79db8557d781d"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/review-rubric.md",
+      "size": 2068,
+      "sha256": "5c86296e29f9ff03992b2205ee32a44b1da19825323676c6353258cbbe8e16cf"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/scripts/common/__init__.py",
+      "size": 74,
+      "sha256": "e29efe317da7e746892083a5918fa21076e7f1a1cbacfcc752552663cda5ffc8"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/scripts/common/command_result.py",
+      "size": 546,
+      "sha256": "c6ee9db9175ab18087bdbbc34b54e291d15fce245c462e30d8fcecd44b9c76a2"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/scripts/common/filesystem.py",
+      "size": 2095,
+      "sha256": "822c21c4f60f50d4e709249fbd74b67a61d2aab51a16785787147bbd3bbc47eb"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/scripts/validate_manifest.py",
+      "size": 23555,
+      "sha256": "1d76d13bc37ffc9b974f9ba5569edce66eca70f7795eea8670deca2c2e6d3951"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/scripts/validate_traceability.py",
+      "size": 4505,
+      "sha256": "ee2fa93ce42aa4e6829e7f9e7ab68f2883d2f07811793971e9401c9fc5e4b8c7"
+    },
+    {
+      "path": "releases/v2.0.5/codex/testforge/skills/verification-reviewer/SKILL.md",
+      "size": 5422,
+      "sha256": "22d0444b3f8ac3ea7b14eec5d4ab73622ce558ff5e95b22ddac49ec282e810e9"
+    },
+    {
+      "path": "releases/v2.0.5/description-custody.json",
+      "size": 299,
+      "sha256": "2fb240ac0004d0e21d25da49651d7b9381dc6f445b5651c00150ef0878775d20"
+    },
+    {
+      "path": "releases/v2.0.5/docs/CAPABILITIES.md",
+      "size": 1093,
+      "sha256": "cd2c64f84b2dd1e2acfe9b6fe1366436741b22154ba41da7c64f6a288c421bf0"
+    },
+    {
+      "path": "releases/v2.0.5/docs/DESCRIPTION-CUSTODY.md",
+      "size": 645,
+      "sha256": "69c4a2428bbbf3bdd18434c5adbfe484b5a58e9fb4a9e5b483d975dedaaf2a05"
+    },
+    {
+      "path": "releases/v2.0.5/docs/HOST-EVIDENCE-BOUNDARY.md",
+      "size": 1489,
+      "sha256": "3ae3a91e0e7e480e699d12559d331e9b889db976ed170dd6e9efefe5b040c9b7"
+    },
+    {
+      "path": "releases/v2.0.5/docs/INSTALL-CLAUDE.md",
+      "size": 2188,
+      "sha256": "fd7cc91195707b45181876d44cc82904e64ddde5e6139e994a4c719b43865471"
+    },
+    {
+      "path": "releases/v2.0.5/docs/INSTALL-CODEX.md",
+      "size": 2809,
+      "sha256": "ce3c4e23f77fc3887d879a9ddffabafacb4565cc555095b8ae645deb755d4acd"
+    },
+    {
+      "path": "releases/v2.0.5/docs/LIMITATIONS.md",
+      "size": 1140,
+      "sha256": "caea704ad7b697c68791d3ee635ba7675215abd6d1cd0723d3d086ae742eed5a"
+    },
+    {
+      "path": "releases/v2.0.5/docs/MAINTAINER-GUIDE.md",
+      "size": 2538,
+      "sha256": "fe7fc76fbb1e3eeb8211b875eaf34c22511618fbda626ddd4507e51cd1faac26"
+    },
+    {
+      "path": "releases/v2.0.5/docs/PACKAGE-REFERENCE.md",
+      "size": 1336,
+      "sha256": "4e3817480cb9891eeb3c2fef8a49f39d31bd43c3bb9c65c26cf3b6654da85787"
+    },
+    {
+      "path": "releases/v2.0.5/docs/PROVENANCE.md",
+      "size": 928,
+      "sha256": "7484389adbaf4f79faa6ea24a759533a20550529396a40d89bb4f644c2d8f7af"
+    },
+    {
+      "path": "releases/v2.0.5/docs/QUICK-START.md",
+      "size": 8784,
+      "sha256": "901330076496287f7ae42b2a1dc0670915ad5ee997bdcfc58f3c6cb405544c2e"
+    },
+    {
+      "path": "releases/v2.0.5/docs/README.md",
+      "size": 1145,
+      "sha256": "5e84ccd0c591efcbf95a2b40b96192514438d12b2bb25a33f5a2c65e1e06706d"
+    },
+    {
+      "path": "releases/v2.0.5/docs/SUPPORT.md",
+      "size": 1843,
+      "sha256": "bcece499c616bae7f0429bec33ac29dc5b1b52dd6df1b57c5065ebe2d5561a4a"
+    },
+    {
+      "path": "releases/v2.0.5/docs/VALIDATION.md",
+      "size": 1534,
+      "sha256": "849fb55876e46a345c3c0a65f94cab0711e24ab475f42cf3a1b623ce39e58619"
+    },
+    {
+      "path": "releases/v2.0.5/LICENSE.md",
+      "size": 2770,
+      "sha256": "ed7874c404bbcf284cb8e3a10ffe2f4c13b0dffec6238215d2171df658fb124e"
+    },
+    {
+      "path": "releases/v2.0.5/manifest.json",
+      "size": 24149,
+      "sha256": "59e1e8eb43073f3dd117d195613bf8ba3c001cf5a573d9d328fa7ceb173ff9ef"
+    },
+    {
+      "path": "releases/v2.0.5/package-receipt.json",
+      "size": 751,
+      "sha256": "bb90bc17c3b85b706516fecb8a9400a0139009bdfbd2194b968ce3d8b59e2ab4"
+    },
+    {
+      "path": "releases/v2.0.5/README.md",
+      "size": 462,
+      "sha256": "206ae0a7d4d8f536a8268fb69651c717bcb9794871129c90f4d10c36cffad32d"
+    },
+    {
+      "path": "releases/v2.0.5/receipt.json",
+      "size": 283,
+      "sha256": "be5564438aac00291661a567224331e3c3e0936be289f8fe7a354fa0493382c8"
+    },
+    {
+      "path": "releases/v2.0.5/TestForge-v2.0.5.zip",
+      "size": 1059947,
+      "sha256": "a00b7178014f5ba3eab1d8997e6357b23e02f63c33a4e1b6a5a782fef37733d7"
+    },
+    {
+      "path": "releases/v2.0.5/TestForge-v2.0.5.zip.sha256",
+      "size": 87,
+      "sha256": "72d433dd01ee2a63196f3b82d798f28e1bb38e326d4c7013d305c3ecebd6938e"
+    },
+    {
+      "path": "releases/v2.0.5/tools/verify_release.py",
+      "size": 11270,
+      "sha256": "7820ca460a19ff344ef3f7088f3edca558f0e9dd4bb9d8e2be3405709e6ad8b8"
+    },
+    {
+      "path": "releases/v2.0.5/verification-report.json",
+      "size": 276,
+      "sha256": "d971ec2e07ad08f5238263e13b3b81d27e0080951bea8958218ba049dafe89b4"
+    },
+    {
       "path": "SECURITY.md",
       "size": 939,
       "sha256": "e985dce607e80fa60c9290cdea64e5f90b2ef0f2d999210f86de5e5d4c857ed9"
@@ -2552,8 +4062,8 @@
     },
     {
       "path": "testforge/CHANGELOG.md",
-      "size": 6681,
-      "sha256": "3ae331aee359207db7a59d239119a366e9ebd731f7b789582853297b16e03e22"
+      "size": 8112,
+      "sha256": "4af93217b7b2a8520af4c7c78f38a697957a7a2a07e6c7ed87db753b9a680e65"
     },
     {
       "path": "testforge/docs/CAPABILITY-MATRIX.md",
@@ -2563,17 +4073,17 @@
     {
       "path": "testforge/docs/DATA-AND-PRIVACY.md",
       "size": 1953,
-      "sha256": "5aaa9543db35971b18baa93174f89b259e5572332ad89bedbe987f4fbd81624e"
+      "sha256": "f8034a1a27d07456f83157f423b8d9304f31c29e30d0168a9b810ee9d10bc917"
     },
     {
       "path": "testforge/docs/HOST-COMPATIBILITY.md",
-      "size": 1596,
-      "sha256": "f28644ac2dab5f05cabf78e306eed70f06743357f79d77f852c95ba29c9b280f"
+      "size": 1637,
+      "sha256": "b3702493739bdb8645d776db69298e791cf0966bfe444c1768e223f028c4814a"
     },
     {
       "path": "testforge/docs/INSTALL-CLAUDE.md",
-      "size": 2317,
-      "sha256": "316db14925a11be78a809526239423e205df7e32a254b1bde166607632c8cc20"
+      "size": 2321,
+      "sha256": "377e5366b8fe56864be8568d6786bf00586f02673d7220977196837df1f657ba"
     },
     {
       "path": "testforge/docs/INSTALL-CODEX.md",
@@ -2588,7 +4098,7 @@
     {
       "path": "testforge/docs/QUICK-START.md",
       "size": 8485,
-      "sha256": "5df0e8e22c1647a7e90627f2d8c7eaf944cd8d27b2a6884145c2e9c0922cfc8d"
+      "sha256": "e5340e8e5b564dfb5db29b54aa5947bbf02531d3c4add3e3c160c81e4772c9c4"
     },
     {
       "path": "testforge/docs/SALES-DEMO.md",
@@ -2628,7 +4138,7 @@
     {
       "path": "testforge/evals/eval-manifest.yaml",
       "size": 784,
-      "sha256": "7aa5977dbb3bad0bf6f0aa319d77896350970540bddc65b9f90d57467ed12efb"
+      "sha256": "992d7e0b8df1d0505564c12545e47bda5854b93f0cf3320651db2bf62c81a71a"
     },
     {
       "path": "testforge/evals/failure-triage-cases.yaml",
@@ -2842,8 +4352,8 @@
     },
     {
       "path": "testforge/fallback/master-prompt.md",
-      "size": 10248,
-      "sha256": "7c0e5375002db985f308b5b69ce5bf7b54f25a14ef03166ca45e5d989f27e759"
+      "size": 10472,
+      "sha256": "5eb68256154d2417fd46c2abe35d0875c1b9d96a0cf58a4730f360aea0a28130"
     },
     {
       "path": "testforge/fallback/output-templates.md",
@@ -2863,17 +4373,17 @@
     {
       "path": "testforge/package-manifest.yaml",
       "size": 1398,
-      "sha256": "1610787909f62164ab02efc07cf645a8739c3c42df3b0cd3c7cae177e02fffc1"
+      "sha256": "d512a404a1db24ae52dc1873bbf5e1f0d137c39241d33aef13e15a5de0ddcb8e"
     },
     {
       "path": "testforge/PROVENANCE.md",
-      "size": 1843,
-      "sha256": "e51458c45033283beefea8facb56e90a1192b640b77d4ed84eb20ce478f2b0f8"
+      "size": 2289,
+      "sha256": "b8573a61f8b4fa048a765d40bde987df38318065adf161da63ede1554fc6d4e5"
     },
     {
       "path": "testforge/README.md",
-      "size": 2643,
-      "sha256": "0edaab24b3a291d5a5f69d0640c4f6f6afdaa19b6d3aa6f3b6603ee9c38a5e43"
+      "size": 2631,
+      "sha256": "e7d3b25c71eba4f59ed16c47a5c59cbac8d0642f0d1749a07de801be9dcf4201"
     },
     {
       "path": "testforge/references/core/boundary-and-equivalence.md",
@@ -2882,8 +4392,8 @@
     },
     {
       "path": "testforge/references/core/oracle-design.md",
-      "size": 1994,
-      "sha256": "14710ad79b2a9e0e41a7214753dcee12fbbe1df7d41992d961c80b4c87d500d0"
+      "size": 2260,
+      "sha256": "3c8bac6291dcc78d3a5c35b3a759d78344a9e83df65a67e0396819b89123c3fd"
     },
     {
       "path": "testforge/references/core/release-assessment.md",
@@ -2993,7 +4503,7 @@
     {
       "path": "testforge/release-manifest.json",
       "size": 45443,
-      "sha256": "30891c82bc14a4934bbf59042cb128f7603d511efa772ac9c98049d20544ed24"
+      "sha256": "0ae22721da8fdb3efc86c0ec21ed538cd6f390494d3886564b634ae23f06e3c4"
     },
     {
       "path": "testforge/scripts/assemble_report.py",
@@ -3003,7 +4513,7 @@
     {
       "path": "testforge/scripts/build_release_manifest.py",
       "size": 2102,
-      "sha256": "18947aae0e1bd84ac465654d3506b4fa62edafbf1591d0edb81d9c6fcff30be8"
+      "sha256": "c839e0787b4219af3a79fda7fd005f4ed6c73253af1764bd837ad0b2cb1ebfc6"
     },
     {
       "path": "testforge/scripts/capture_command.py",
@@ -3077,8 +4587,8 @@
     },
     {
       "path": "testforge/skills/software-verification/activation-examples.md",
-      "size": 949,
-      "sha256": "5b894ecfe69d30e1bf4d945162d9bf1eaa9032a5bbef4156c281047d28085b5d"
+      "size": 1164,
+      "sha256": "99e5e59face12c91633a7926e2a49958077803ddaf3c0e99dedfc040350aebb1"
     },
     {
       "path": "testforge/skills/software-verification/agents/openai.yaml",
@@ -3352,8 +4862,8 @@
     },
     {
       "path": "testforge/skills/software-verification/fallback/master-prompt.md",
-      "size": 7590,
-      "sha256": "1be6ab9546ff40c9eb3537efa2a4793bd66baba4db53865437cfd39dbeeedbb6"
+      "size": 7930,
+      "sha256": "b98739d099930cf00c7f75720cf33ff08b6c0b7d8da7ad7d9c46a7c5b7f05df8"
     },
     {
       "path": "testforge/skills/software-verification/fallback/output-templates.md",
@@ -3387,8 +4897,8 @@
     },
     {
       "path": "testforge/skills/software-verification/references/core/oracle-design.md",
-      "size": 1951,
-      "sha256": "bc772fccb596b49c9b4b1c9fe56fa0377bf75a697f11f1f43cb808a90363e6d8"
+      "size": 2217,
+      "sha256": "e1a4f221a04eaea34debc7add2bb463adbf337b32998f69b34bd34311470e4a6"
     },
     {
       "path": "testforge/skills/software-verification/references/core/release-assessment.md",
@@ -3457,8 +4967,8 @@
     },
     {
       "path": "testforge/skills/software-verification/references/specialized/agent-research-workflows.md",
-      "size": 4416,
-      "sha256": "fea84b039299d93f2f59104455f5ee3f4b3cc6c14cd84e62000955ba458ca6cd"
+      "size": 4363,
+      "sha256": "d9b994bf845165e1e16bc35ac7c5d2e49dbcf939228b3ef8cae593e233e9bd56"
     },
     {
       "path": "testforge/skills/software-verification/references/specialized/contract-testing.md",
@@ -3577,13 +5087,13 @@
     },
     {
       "path": "testforge/skills/software-verification/SKILL.md",
-      "size": 16315,
-      "sha256": "dd56282bac220fd003d85758ec39c4aed5c583a27775669a8f96e482dd32b27e"
+      "size": 7234,
+      "sha256": "8937218f4bea61b2d18ad9913c35dbeb6c3a4640702daa886e9322d9279b76ee"
     },
     {
       "path": "testforge/skills/verification-reviewer/adversarial-checks.md",
-      "size": 1145,
-      "sha256": "325b3079dc7ea8891d8caf52bb76fa030939da14709ab7773b8bcb384f606c42"
+      "size": 1359,
+      "sha256": "43ee1c028775c26206fd8695874ccdee1db5c012d978f861f5d1fda373db5d25"
     },
     {
       "path": "testforge/skills/verification-reviewer/agents/openai.yaml",
@@ -3642,8 +5152,8 @@
     },
     {
       "path": "testforge/skills/verification-reviewer/SKILL.md",
-      "size": 5229,
-      "sha256": "8c058059f83d1b22f8f38cbe20023497d91c0029a6828c5d8610f83892642f6e"
+      "size": 5422,
+      "sha256": "22d0444b3f8ac3ea7b14eec5d4ab73622ce558ff5e95b22ddac49ec282e810e9"
     },
     {
       "path": "testforge/tests/__init__.py",
@@ -3652,8 +5162,8 @@
     },
     {
       "path": "testforge/tests/test_host_packaging.py",
-      "size": 2516,
-      "sha256": "cf5d8a5c80505b88afe1f4d88cf9edefebda53b6efab8741c3bdec8d7883ef10"
+      "size": 2511,
+      "sha256": "0d07d8195fb14328ddfa644a000b937616bd7e90555c32af2527b4195ddf15fb"
     },
     {
       "path": "testforge/tests/test_metered_verification.py",
@@ -3678,7 +5188,7 @@
     {
       "path": "tests/test_documentation.py",
       "size": 5466,
-      "sha256": "78108c3bb3b0624095c6ab4d9138f47248e9baa3c42b5e4baffdcb1aaba0c1b8"
+      "sha256": "0258bb1f755b99d32ae948f61dbc711f915521a5b0c172a7169af40ee522d01b"
     },
     {
       "path": "tests/test_estate_quality.py",
@@ -3693,12 +5203,12 @@
     {
       "path": "tests/test_public_distribution.py",
       "size": 6110,
-      "sha256": "092a22062ea5e85164756fdbaf7b8c51bdf0669b77d5dd3ba1607726ab620348"
+      "sha256": "d068897670adbfacac0b9d4a48d457729d2b4b3c16aa192542b2d062ba1da8f2"
     },
     {
       "path": "tests/test_release_identity.py",
       "size": 4665,
-      "sha256": "80ec6126951fa5246724d8591a284424060271d4bed08a24e3445ca4e27e7389"
+      "sha256": "e729a8485c38c2fa9b618c860286055f3ffa8ef261a627951d8561af1ef840e7"
     },
     {
       "path": "tests/test_report_content.py",
@@ -3857,13 +5367,13 @@
     },
     {
       "path": "tools/build_public_release.py",
-      "size": 8583,
-      "sha256": "15e2de37f2367ff7012975495c294c149fe109232135e53737890ed70617dfb7"
+      "size": 8751,
+      "sha256": "be8d7337cc859edaf08dc56f5dd00247db0017d93075a16e3c32883d8e3f3dad"
     },
     {
       "path": "tools/rebuild_public_release.py",
-      "size": 5957,
-      "sha256": "df1d19ee6408a84d8423895dd7ec7a672ded0f77fc5a13234868d98a7cd33416"
+      "size": 6044,
+      "sha256": "0724664108bdf8794d095fa2302589478939e680fdefb6209113f367445475fb"
     },
     {
       "path": "tools/source_text_policy.py",
@@ -3872,13 +5382,13 @@
     },
     {
       "path": "tools/validate_release_manifests.py",
-      "size": 5205,
-      "sha256": "9e8f9703cd921b80333bff191e28dc1383063f21b116401722bf1bc823449c32"
+      "size": 5169,
+      "sha256": "f85c1061d6dc4cdbbe73aa2e089b5eea82c1d9ead878c22d01a0ad10037a669a"
     },
     {
       "path": "tools/verify_current_release.py",
-      "size": 3434,
-      "sha256": "f5d8878746a5497930c9b6561f0d06b5e5139fc71c8b2a97d37e5da6a6907976"
+      "size": 3679,
+      "sha256": "057944ba2dde7a3a6670e593dbae6ba48d5c7a4dbc5f250e1fab3558561ddd32"
     },
     {
       "path": "tools/verify_family_release.py",
@@ -3957,8 +5467,8 @@
     },
     {
       "path": "verification/estate-root-review/CURRENT-RELEASE.json",
-      "size": 635,
-      "sha256": "7092a06a30be958e4db6d982a1169c3cbc0bf7fc0586ce101e9b51993f35d761"
+      "size": 760,
+      "sha256": "3225c604b39192f24788995f61f84f422551c2b037d22149ed3970c7567b0d3f"
     },
     {
       "path": "verification/estate-root-review/R5-ACCEPTANCE.json",
@@ -4261,5 +5771,5 @@
       "sha256": "3077f2273126e425873c1ac76206602a07007deb8843171127e9d80f71c1e73c"
     }
   ],
-  "note": "release-manifest.json, release-assets/, and ignored local evaluation-results/ are excluded from this source-tree hash list; releases/v2.0.0 governs the dual-host customer kit, while release-assets/v1.1.4/openai-submission-custody.json retains the separately reviewed OpenAI portal payload; UTF-8 text hashes use canonical LF line endings for cross-platform validation"
+  "note": "release-manifest.json, release-assets/, and ignored local evaluation-results/ are excluded from this source-tree hash list; releases/v2.0.5 governs the dual-host customer kit, while release-assets/v1.1.4/openai-submission-custody.json retains the separately reviewed OpenAI portal payload; UTF-8 text hashes use canonical LF line endings for cross-platform validation"
 }

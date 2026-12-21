@@ -1,8 +1,8 @@
 {
   "format_version": "1.0",
   "package": "testforge",
-  "version": "2.0.0",
-  "release_date": "2026-09-05",
+  "version": "2.0.5",
+  "release_date": "2026-12-21",
   "artifact_count": 242,
   "artifacts": [
     {
@@ -107,8 +107,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 6681,
-      "sha256": "3ae331aee359207db7a59d239119a366e9ebd731f7b789582853297b16e03e22"
+      "size": 8112,
+      "sha256": "4af93217b7b2a8520af4c7c78f38a697957a7a2a07e6c7ed87db753b9a680e65"
     },
     {
       "path": "docs/CAPABILITY-MATRIX.md",
@@ -118,17 +118,17 @@
     {
       "path": "docs/DATA-AND-PRIVACY.md",
       "size": 1953,
-      "sha256": "5aaa9543db35971b18baa93174f89b259e5572332ad89bedbe987f4fbd81624e"
+      "sha256": "f8034a1a27d07456f83157f423b8d9304f31c29e30d0168a9b810ee9d10bc917"
     },
     {
       "path": "docs/HOST-COMPATIBILITY.md",
-      "size": 1596,
-      "sha256": "f28644ac2dab5f05cabf78e306eed70f06743357f79d77f852c95ba29c9b280f"
+      "size": 1637,
+      "sha256": "b3702493739bdb8645d776db69298e791cf0966bfe444c1768e223f028c4814a"
     },
     {
       "path": "docs/INSTALL-CLAUDE.md",
-      "size": 2317,
-      "sha256": "316db14925a11be78a809526239423e205df7e32a254b1bde166607632c8cc20"
+      "size": 2321,
+      "sha256": "377e5366b8fe56864be8568d6786bf00586f02673d7220977196837df1f657ba"
     },
     {
       "path": "docs/INSTALL-CODEX.md",
@@ -143,7 +143,7 @@
     {
       "path": "docs/QUICK-START.md",
       "size": 8485,
-      "sha256": "5df0e8e22c1647a7e90627f2d8c7eaf944cd8d27b2a6884145c2e9c0922cfc8d"
+      "sha256": "e5340e8e5b564dfb5db29b54aa5947bbf02531d3c4add3e3c160c81e4772c9c4"
     },
     {
       "path": "docs/SALES-DEMO.md",
@@ -183,7 +183,7 @@
     {
       "path": "evals/eval-manifest.yaml",
       "size": 784,
-      "sha256": "7aa5977dbb3bad0bf6f0aa319d77896350970540bddc65b9f90d57467ed12efb"
+      "sha256": "992d7e0b8df1d0505564c12545e47bda5854b93f0cf3320651db2bf62c81a71a"
     },
     {
       "path": "evals/failure-triage-cases.yaml",
@@ -397,8 +397,8 @@
     },
     {
       "path": "fallback/master-prompt.md",
-      "size": 10248,
-      "sha256": "7c0e5375002db985f308b5b69ce5bf7b54f25a14ef03166ca45e5d989f27e759"
+      "size": 10472,
+      "sha256": "5eb68256154d2417fd46c2abe35d0875c1b9d96a0cf58a4730f360aea0a28130"
     },
     {
       "path": "fallback/output-templates.md",
@@ -418,17 +418,17 @@
     {
       "path": "package-manifest.yaml",
       "size": 1398,
-      "sha256": "1610787909f62164ab02efc07cf645a8739c3c42df3b0cd3c7cae177e02fffc1"
+      "sha256": "d512a404a1db24ae52dc1873bbf5e1f0d137c39241d33aef13e15a5de0ddcb8e"
     },
     {
       "path": "PROVENANCE.md",
-      "size": 1843,
-      "sha256": "e51458c45033283beefea8facb56e90a1192b640b77d4ed84eb20ce478f2b0f8"
+      "size": 2289,
+      "sha256": "b8573a61f8b4fa048a765d40bde987df38318065adf161da63ede1554fc6d4e5"
     },
     {
       "path": "README.md",
-      "size": 2643,
-      "sha256": "0edaab24b3a291d5a5f69d0640c4f6f6afdaa19b6d3aa6f3b6603ee9c38a5e43"
+      "size": 2631,
+      "sha256": "e7d3b25c71eba4f59ed16c47a5c59cbac8d0642f0d1749a07de801be9dcf4201"
     },
     {
       "path": "references/core/boundary-and-equivalence.md",
@@ -437,8 +437,8 @@
     },
     {
       "path": "references/core/oracle-design.md",
-      "size": 1994,
-      "sha256": "14710ad79b2a9e0e41a7214753dcee12fbbe1df7d41992d961c80b4c87d500d0"
+      "size": 2260,
+      "sha256": "3c8bac6291dcc78d3a5c35b3a759d78344a9e83df65a67e0396819b89123c3fd"
     },
     {
       "path": "references/core/release-assessment.md",
@@ -553,7 +553,7 @@
     {
       "path": "scripts/build_release_manifest.py",
       "size": 2102,
-      "sha256": "18947aae0e1bd84ac465654d3506b4fa62edafbf1591d0edb81d9c6fcff30be8"
+      "sha256": "c839e0787b4219af3a79fda7fd005f4ed6c73253af1764bd837ad0b2cb1ebfc6"
     },
     {
       "path": "scripts/capture_command.py",
@@ -627,8 +627,8 @@
     },
     {
       "path": "skills/software-verification/activation-examples.md",
-      "size": 949,
-      "sha256": "5b894ecfe69d30e1bf4d945162d9bf1eaa9032a5bbef4156c281047d28085b5d"
+      "size": 1164,
+      "sha256": "99e5e59face12c91633a7926e2a49958077803ddaf3c0e99dedfc040350aebb1"
     },
     {
       "path": "skills/software-verification/agents/openai.yaml",
@@ -902,8 +902,8 @@
     },
     {
       "path": "skills/software-verification/fallback/master-prompt.md",
-      "size": 7590,
-      "sha256": "1be6ab9546ff40c9eb3537efa2a4793bd66baba4db53865437cfd39dbeeedbb6"
+      "size": 7930,
+      "sha256": "b98739d099930cf00c7f75720cf33ff08b6c0b7d8da7ad7d9c46a7c5b7f05df8"
     },
     {
       "path": "skills/software-verification/fallback/output-templates.md",
@@ -937,8 +937,8 @@
     },
     {
       "path": "skills/software-verification/references/core/oracle-design.md",
-      "size": 1951,
-      "sha256": "bc772fccb596b49c9b4b1c9fe56fa0377bf75a697f11f1f43cb808a90363e6d8"
+      "size": 2217,
+      "sha256": "e1a4f221a04eaea34debc7add2bb463adbf337b32998f69b34bd34311470e4a6"
     },
     {
       "path": "skills/software-verification/references/core/release-assessment.md",
@@ -1007,8 +1007,8 @@
     },
     {
       "path": "skills/software-verification/references/specialized/agent-research-workflows.md",
-      "size": 4416,
-      "sha256": "fea84b039299d93f2f59104455f5ee3f4b3cc6c14cd84e62000955ba458ca6cd"
+      "size": 4363,
+      "sha256": "d9b994bf845165e1e16bc35ac7c5d2e49dbcf939228b3ef8cae593e233e9bd56"
     },
     {
       "path": "skills/software-verification/references/specialized/contract-testing.md",
@@ -1127,13 +1127,13 @@
     },
     {
       "path": "skills/software-verification/SKILL.md",
-      "size": 16315,
-      "sha256": "dd56282bac220fd003d85758ec39c4aed5c583a27775669a8f96e482dd32b27e"
+      "size": 7234,
+      "sha256": "8937218f4bea61b2d18ad9913c35dbeb6c3a4640702daa886e9322d9279b76ee"
     },
     {
       "path": "skills/verification-reviewer/adversarial-checks.md",
-      "size": 1145,
-      "sha256": "325b3079dc7ea8891d8caf52bb76fa030939da14709ab7773b8bcb384f606c42"
+      "size": 1359,
+      "sha256": "43ee1c028775c26206fd8695874ccdee1db5c012d978f861f5d1fda373db5d25"
     },
     {
       "path": "skills/verification-reviewer/agents/openai.yaml",
@@ -1192,8 +1192,8 @@
     },
     {
       "path": "skills/verification-reviewer/SKILL.md",
-      "size": 5229,
-      "sha256": "8c058059f83d1b22f8f38cbe20023497d91c0029a6828c5d8610f83892642f6e"
+      "size": 5422,
+      "sha256": "22d0444b3f8ac3ea7b14eec5d4ab73622ce558ff5e95b22ddac49ec282e810e9"
     },
     {
       "path": "tests/__init__.py",
@@ -1202,8 +1202,8 @@
     },
     {
       "path": "tests/test_host_packaging.py",
-      "size": 2516,
-      "sha256": "cf5d8a5c80505b88afe1f4d88cf9edefebda53b6efab8741c3bdec8d7883ef10"
+      "size": 2511,
+      "sha256": "0d07d8195fb14328ddfa644a000b937616bd7e90555c32af2527b4195ddf15fb"
     },
     {
       "path": "tests/test_metered_verification.py",
@@ -1216,5 +1216,5 @@
       "sha256": "ce0c4eeed8c0be9e89180d8c761f9f254431ff1a05f78b7351506a69cf22b8a0"
     }
   ],
-  "note": "release-manifest.json, release-assets/, and ignored local evaluation-results/ are excluded from this source-tree hash list; releases/v2.0.0 governs the dual-host customer kit, while release-assets/v1.1.4/openai-submission-custody.json retains the separately reviewed OpenAI portal payload; UTF-8 text hashes use canonical LF line endings for cross-platform validation"
+  "note": "release-manifest.json, release-assets/, and ignored local evaluation-results/ are excluded from this source-tree hash list; releases/v2.0.5 governs the dual-host customer kit, while release-assets/v1.1.4/openai-submission-custody.json retains the separately reviewed OpenAI portal payload; UTF-8 text hashes use canonical LF line endings for cross-platform validation"
 }
