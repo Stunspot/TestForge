@@ -4,11 +4,11 @@ Claude capabilities, eligible plans, organization controls, and interface labels
 
 1. Confirm the account or organization exposes custom Skills and any execution capability needed for deterministic scripts.
 2. Follow the current host workflow for uploading a custom skill.
-3. Upload `claude-ai/software-verification-v2.0.1.zip` and `claude-ai/verification-reviewer-v2.0.1.zip` separately.
+3. Upload `claude-ai/software-verification-v2.0.5.zip` and `claude-ai/verification-reviewer-v2.0.5.zip` separately.
 4. Enable both skills if the host provides an enablement control.
 5. Start a new conversation and test the operator and reviewer separately.
 
-Do not combine the archives, upload the entire repository, or upload a ZIP containing only `SKILL.md`. Each supplied ZIP contains one matching top-level skill folder and its runtime dependency closure.
+Do not combine the archives, upload the entire repository, or upload a ZIP containing only `SKILL.md`. Each supplied ZIP contains `SKILL.md` and its complete runtime dependency closure at the archive root.
 
 Live upload, enablement, discovery, progressive resource loading, script execution, reviewer handoff, and persistence were not exercised for this release. If a skill does not appear, preserve the visible error and check account capabilities, organization policy, upload state, and enablement before changing the archive.
 ## Update

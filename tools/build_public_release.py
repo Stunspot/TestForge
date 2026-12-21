@@ -17,8 +17,8 @@ from source_text_policy import assert_text_entries, assert_source_text
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "2.0.1"
-DATE = "2026-10-12"
+VERSION = "2.0.5"
+DATE = "2026-12-21"
 OUT = ROOT / "releases" / f"v{VERSION}"
 PREFIX = f"testforge-v{VERSION}"
 HANDLES = ("software-verification", "verification-reviewer")
@@ -28,7 +28,7 @@ DOCS = (
     "MAINTAINER-GUIDE.md", "PACKAGE-REFERENCE.md", "DESCRIPTION-CUSTODY.md",
     "PROVENANCE.md", "HOST-EVIDENCE-BOUNDARY.md",
 )
-ZIP_TIME = (2026, 9, 5, 12, 0, 0)
+ZIP_TIME = (2026, 12, 21, 12, 0, 0)
 
 
 def digest(data: bytes) -> str:
@@ -121,10 +121,10 @@ def main(argv: list[str] | None = None) -> int:
         text = (ROOT / "release-docs" / name).read_text(encoding="utf-8")
         text = text.replace(f"../releases/v{VERSION}/", "../")
         (out / "docs" / name).write_text(text, encoding="utf-8", newline="\n")
-    (out / "README.md").write_text(
-        (ROOT / "release-docs" / "ROOT-README.md").read_text(encoding="utf-8"),
-        encoding="utf-8", newline="\n",
-    )
+    root_readme = (ROOT / "release-docs" / "ROOT-README.md").read_text(encoding="utf-8")
+    for doc_name in ("QUICK-START.md", "PACKAGE-REFERENCE.md", "SUPPORT.md"):
+        root_readme = root_readme.replace(f"({doc_name})", f"(docs/{doc_name})")
+    (out / "README.md").write_text(root_readme, encoding="utf-8", newline="\n")
     manifest = {
         "claude_archives": [],
         "excluded_generated_caches": {handle: [] for handle in HANDLES},
@@ -153,7 +153,7 @@ def main(argv: list[str] | None = None) -> int:
 
     package_receipt = {
         "schema": "cd-family-package-receipt/v1", "family": "testforge", "version": VERSION,
-        "built_at": f"{DATE}T12:00:00-05:00", "status": "static-package-built",
+        "built_at": f"{DATE}T12:00:00-06:00", "status": "static-package-built",
         "claim_boundary": manifest["package_claim_boundary"],
         "codex_plugin": "codex/testforge", "claude_archives": manifest["claude_archives"],
     }

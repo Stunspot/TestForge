@@ -1,6 +1,6 @@
 {
   "name": "testforge",
-  "version": "2.0.1",
+  "version": "2.0.5",
   "description": "Risk-driven software verification and independent evidence review for coding Agents.",
   "author": {
     "name": "Collaborative Dynamics",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "TestForge",
     "shortDescription": "☠️ Finished-work verdicts with an independent skeptic.",
-    "longDescription": "Run explicit release-grade adversarial verification on frozen software candidates, capture decision-changing evidence, issue one bounded verdict, and challenge it with an independent skeptical reviewer.",
+    "longDescription": "Run release-grade adversarial verification on frozen software candidates, capture decision-changing evidence, issue one bounded verdict, and challenge it with an independent skeptical reviewer.",
     "developerName": "Collaborative Dynamics",
     "websiteURL": "https://github.com/Stunspot/TestForge",
     "privacyPolicyURL": "https://github.com/Stunspot/TestForge/blob/main/testforge/docs/DATA-AND-PRIVACY.md",

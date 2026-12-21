@@ -2,7 +2,7 @@
 
 # TestForge
 
-TestForge is a free Collaborative Dynamics Augment that gives inexpensive local coding Agents a verification discipline they do not reliably improvise on their own. It attacks an explicitly submitted, frozen release candidate with risk-ranked evidence instead of turning ordinary implementation into a comforting—and endless—pile of green checkmarks.
+TestForge is a free Collaborative Dynamics Augment that gives coding Agents a verification discipline they do not reliably improvise on their own. It attacks finished, frozen release candidates with risk-ranked evidence instead of turning work into a comforting—and endless—pile of green checkmarks.
 
 The bundled Augment testbed generalizes the same discipline beyond code. Every capability you build can carry behavioral evals, run isolated trials, expose the exact failed dimensions, guide reengineering, seal the evidence, promote a reviewed passing baseline, and detect regression later. TestForge makes “I should check this” an operative capability and “it worked before” a durable record.
 
@@ -43,9 +43,9 @@ TestForge is advisory verification machinery. It does not prove defect freedom, 
 ## Repository map
 
 - [`docs/`](docs/) - the tailored GitHub Pages site, generated hero artwork, and site-source boundary.
-- [`testforge/`](testforge/) - the complete portable TestForge Augment v2.0.1.
+- [`testforge/`](testforge/) - the complete portable TestForge Augment v2.0.5.
 - [`testforge/docs/QUICK-START.md`](testforge/docs/QUICK-START.md) - install and first-use guide.
-- [`RELEASE-NOTES-v2.0.0.md`](RELEASE-NOTES-v2.0.0.md) - metered-verification safeguards and exact evidence boundary.
+- [`RELEASE-NOTES-v2.0.5.md`](RELEASE-NOTES-v2.0.5.md) - current v2.0.5 release summary, mandatory-reflex and producer-driven oracle updates, and evidence boundaries.
 - [`ARCHIVE-CUSTODY.md`](ARCHIVE-CUSTODY.md) - canonical Augment, plugin, standalone-skill, Claude, GitHub, and backup custody.
 - [`PLUGIN-DIRECTORY-SUBMISSION-v1.1.4.md`](PLUGIN-DIRECTORY-SUBMISSION-v1.1.4.md) - exact OpenAI draft listing, portal-specific upload custody, reviewer cases, and owner-only submission gate.
 - [`testforge/docs/SALES-DEMO.md`](testforge/docs/SALES-DEMO.md) - a compact proof-of-value scenario.
@@ -59,15 +59,15 @@ codex plugin marketplace add Stunspot/TestForge
 codex plugin add testforge@cd-testforge
 ```
 
-Start a new Codex task, then invoke `$software-verification` or `$verification-reviewer`. The plugin bundles the two self-contained TestForge v2.0.1 skills so their doctrine, tools, examples, and status vocabulary stay aligned. The separate Augment behavioral-evaluation harness remains in this repository rather than the skills-only plugin. Its marketplace namespace is product-specific, so TestForge can coexist with other Collaborative Dynamics plugin repositories.
+Start a new Codex task, then invoke `$software-verification` or `$verification-reviewer`. The plugin bundles the two self-contained TestForge v2.0.5 skills so their doctrine, tools, examples, and status vocabulary stay aligned. The separate Augment behavioral-evaluation harness remains in this repository rather than the skills-only plugin. Its marketplace namespace is product-specific, so TestForge can coexist with other Collaborative Dynamics plugin repositories.
 
-Version2.0.1 carries the [accepted2.0.0 repair](verification/estate-public-repair-20261010/ACCEPTANCE.md) under a distinct update identity; see [current release notes](RELEASE-NOTES-v2.0.1.md). [Download the complete current ZIP](https://github.com/Stunspot/TestForge/releases/download/v2.0.1/TestForge-v2.0.1.zip).
+Version 2.0.5 unifies the mandatory-reflex operator, producer-driven oracle upgrades, public documentation, release manifests, and package artifacts under one synchronized version identity; see [current release notes](RELEASE-NOTES-v2.0.5.md). [Download the complete current ZIP](https://github.com/Stunspot/TestForge/releases/download/v2.0.5/TestForge-v2.0.5.zip).
 
 ## Quick start: use the standalone Agent SKILLs
 
-Download the current release and open `testforge-v2.0.1/docs/QUICK-START.md`. The ZIP carries the complete plugin under `testforge-v2.0.1/codex/testforge/`; expose both complete directories under its `skills/` through your Agent host's skill mechanism. In a repository checkout the equivalent maintained directories are `testforge/skills/`. Host-specific notes are included for [Codex](testforge/adapters/codex.md), [Claude Code](testforge/adapters/claude-code.md), [GitHub](testforge/adapters/github.md), [local shell](testforge/adapters/local-shell.md) and [copy-paste chat](testforge/adapters/copy-paste-chat.md).
+Download the current release and open `testforge-v2.0.5/docs/QUICK-START.md`. The ZIP carries the complete plugin under `testforge-v2.0.5/codex/testforge/`; expose both complete directories under its `skills/` through your Agent host's skill mechanism. In a repository checkout the equivalent maintained directories are `testforge/skills/`. Host-specific notes are included for [Codex](testforge/adapters/codex.md), [Claude Code](testforge/adapters/claude-code.md), [GitHub](testforge/adapters/github.md), [local shell](testforge/adapters/local-shell.md) and [copy-paste chat](testforge/adapters/copy-paste-chat.md).
 
-The current v2.0.1 release kit preserves the complete Augment, Codex plugin source, and both Claude skill archives with static package receipts. The maintained repository separately exposes current Claude upload archives. The latest retained OpenAI skills-only portal packet is v1.1.4; it is built and repository-tested, but this repository does not claim it was uploaded, scanned by the current portal, approved, published, or made discoverable. See [archive custody](ARCHIVE-CUSTODY.md) for exact object identities and boundaries.
+The current v2.0.5 release kit preserves the complete Augment, Codex plugin source, and both Claude skill archives with static package receipts. The maintained repository separately exposes current Claude upload archives. The latest retained OpenAI skills-only portal packet is v1.1.4; it is built and repository-tested, but this repository does not claim it was uploaded, scanned by the current portal, approved, published, or made discoverable. See [archive custody](ARCHIVE-CUSTODY.md) for exact object identities and boundaries.
 
 Then start with:
 

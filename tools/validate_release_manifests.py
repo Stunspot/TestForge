@@ -12,7 +12,7 @@ import zipfile
 
 REPO = Path(__file__).resolve().parents[1]
 PACKAGE = REPO / "testforge"
-VERSION = "2.0.0"
+VERSION = "2.0.5"
 CURRENT_CLAUDE = REPO / "claude-ai"
 RELEASE = REPO / "releases" / f"v{VERSION}"
 RELEASE_CLAUDE = RELEASE / "claude"
@@ -143,7 +143,6 @@ def main() -> int:
                 skill,
                 CURRENT_CLAUDE / f"{skill}-v{VERSION}.zip",
                 PACKAGE / "skills" / skill,
-                archive_root=skill,
             )
         )
     if errors:

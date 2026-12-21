@@ -17,10 +17,10 @@ from source_text_policy import assert_text_entries, assert_source_text
 
 REPO = Path(__file__).resolve().parents[1]
 PACKAGE = REPO / "testforge"
-VERSION = "2.0.0"
-RELEASE_DATE = "2026-09-05"
+VERSION = "2.0.5"
+RELEASE_DATE = "2026-12-21"
 SKILLS = ("software-verification", "verification-reviewer")
-FIXED_TIME = (2026, 1, 1, 0, 0, 0)
+FIXED_TIME = (2026, 12, 21, 12, 0, 0)
 EXCLUDED = {
     "__pycache__",
     ".pytest_cache",
@@ -90,7 +90,7 @@ def write_zip(source: Path, output: Path, top_level: str) -> None:
             for name, payload in entries:
                 info = zipfile.ZipInfo(name, date_time=FIXED_TIME)
                 info.compress_type = zipfile.ZIP_DEFLATED
-                info.external_attr = 0o644 << 16
+                info.external_attr = 0o100644 << 16
                 archive.writestr(info, payload)
         os.replace(temporary, output)
     finally:
@@ -107,7 +107,7 @@ def write_manifest(root: Path, package_name: str) -> None:
         "release_date": RELEASE_DATE,
         "artifact_count": len(artifacts),
         "artifacts": artifacts,
-        "note": "release-manifest.json, release-assets/, and ignored local evaluation-results/ are excluded from this source-tree hash list; releases/v2.0.0 governs the dual-host customer kit, while release-assets/v1.1.4/openai-submission-custody.json retains the separately reviewed OpenAI portal payload; UTF-8 text hashes use canonical LF line endings for cross-platform validation",
+        "note": "release-manifest.json, release-assets/, and ignored local evaluation-results/ are excluded from this source-tree hash list; releases/v2.0.5 governs the dual-host customer kit, while release-assets/v1.1.4/openai-submission-custody.json retains the separately reviewed OpenAI portal payload; UTF-8 text hashes use canonical LF line endings for cross-platform validation",
     }
     output.write_text(
         json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n"
@@ -144,7 +144,7 @@ def main(argv: list[str] | None = None) -> int:
     archives = {}
     for skill in SKILLS:
         output = REPO / "claude-ai" / f"{skill}-v{VERSION}.zip"
-        write_zip(PACKAGE / "skills" / skill, output, skill)
+        write_zip(PACKAGE / "skills" / skill, output, "")
         archives[skill] = sha256(output)
     write_manifest(PACKAGE, "testforge")
     write_manifest(REPO, "testforge-public-repository")

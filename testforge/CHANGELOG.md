@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.0.5 - 2026-12-21
+
+- Synchronized the public GitHub repository, Codex plugin, Claude archives, project site, customer documentation, release manifests, and package receipts under one unified `2.0.5` release identity.
+- Cleaned public mandatory-reflex phrasing in `software-verification/SKILL.md` while preserving the exact metered-verification preflight and no-premature-sealing contracts.
+- Fixed stale `2.0.3`/`2.0.1` links and version pins inside packaged customer docs and clarified optional detached `.sha256` verification in `VALIDATION.md`.
+- Restored 100% green repository, distribution, packaging, and documentation tests.
+
+## 2.0.4 - 2026-12-21
+
+- Added producer-driven verification and inspect-before-guessing oracle guidance across `software-verification/SKILL.md`, `references/core/oracle-design.md`, `verification-reviewer/SKILL.md`, and `verification-reviewer/adversarial-checks.md`, rejecting empty-store runs and author-invented fixtures that mirror a reader's guessed schema.
+
+## 2.0.3 - 2026-12-09
+
+- Restored mandatory TestForge reflex wording across Codex and Claude `software-verification/SKILL.md` and repaired the standalone Claude `verification-reviewer` archive.
+
+## 2.0.1 - 2026-10-12
+
+- Delivered the completed neutral-request, provenance, identity, and native-acquisition repairs under a distinct update identity, aligned description custody with actual cues, and preserved all 114 runtime files.
+
 ## 2.0.0 - 2026-09-05
 
 - Mark removal of the shipped assessor JSON `plan_sha256` field as a compatibility break; callers must stop requiring it.

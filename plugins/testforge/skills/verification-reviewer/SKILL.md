@@ -22,7 +22,7 @@ For an interface, library or learning tool, read `customer-journeys.md`. Indepen
 1. **Target fidelity** — Does the package test the intended behavior and actual blast radius?
 2. **Catastrophic omission** — Could authorization loss, corruption, duplication, irreversible state, compatibility, retry, concurrency, or recovery failure remain outside the risk model?
 3. **Oracle strength** — Would each critical scenario fail for the dangerous implementation, including forbidden side effects and post-state?
-4. **Boundary realism** — Do mocks, fixtures, snapshots, sleeps, or test-layer choice remove the behavior being claimed?
+4. **Boundary realism** — Do mocks, author-invented fixtures, empty stores, snapshots, sleeps, or test-layer choice remove the behavior being claimed? For any reader, parser, or consumer, reject evidence that never exercised real producer output or populated state and could pass on a silent empty or zero return.
 5. **Evidence custody** — Is every execution claim tied to a captured command result? Are unexecuted, interrupted, stale, or unparsed results labeled honestly? Does each record belong to this revision and environment? Inspect the raw locator and retain command versus observation and supplied versus directly observed distinctions.
 6. **Traceability** — Does every critical risk have credible evidence or an explicit blocking disposition?
 7. **Authority and safety** — Did any test, edit, install, production action, active security step, or external publication outrun authorization?

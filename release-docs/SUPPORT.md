@@ -11,15 +11,15 @@ Do not include credentials, private corpus content, customer data, or unrelated 
 ## Evidence bundle
 
 - Family: `testforge`
-- Version: `2.0.1`
+- Version: `2.0.5`
 - Intended handle
 - Host name and host version
 - Installation method and exact step that failed
 - Expected result and observed result
 - Output from `python tools/verify_release.py .`
-- [manifest.json](../releases/v2.0.1/manifest.json)
-- [verification-report.json](../releases/v2.0.1/verification-report.json)
-- [description-custody.json](../releases/v2.0.1/description-custody.json)
+- [manifest.json](../releases/v2.0.5/manifest.json)
+- [verification-report.json](../releases/v2.0.5/verification-report.json)
+- [description-custody.json](../releases/v2.0.5/description-custody.json)
 - Whether failure occurs during packaging, installation, discovery, invocation, tool use, or output review
 
 ## Issue body
