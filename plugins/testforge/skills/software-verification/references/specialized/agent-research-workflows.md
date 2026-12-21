@@ -1,6 +1,6 @@
 # Test agent and research workflows at their evidence boundaries
 
-Use for an explicitly submitted frozen workflow, evaluator or research-execution harness. TestForge verifies the software and the bounded execution claim. Scientific validity, sound experimental design and publication fitness need their own domain oracles. Do not turn this reference into an instruction to run a research campaign or extend ordinary implementation testing.
+Use for a completed, frozen workflow, evaluator or research-execution harness. TestForge verifies the software and the bounded execution claim. Scientific validity, sound experimental design and publication fitness need their own domain oracles. Do not turn this reference into an instruction to run a research campaign.
 
 ## Separate the claimants
 

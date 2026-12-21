@@ -79,7 +79,8 @@ def files(root: Path, excluded_file: Path | None = None) -> list[Path]:
 
 
 def write_zip(source: Path, output: Path, top_level: str) -> None:
-    entries = check_tree(source, files(source), top_level)
+    ordered = sorted(files(source), key=lambda path: path.relative_to(source).as_posix())
+    entries = check_tree(source, ordered, top_level)
     assert_text_entries(entries)
     output.parent.mkdir(parents=True, exist_ok=True)
     fd, temporary_path = tempfile.mkstemp(prefix=".testforge-", suffix=".building", dir=output.parent)

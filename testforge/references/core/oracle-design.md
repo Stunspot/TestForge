@@ -11,7 +11,7 @@ Strong oracles usually combine:
 - ordering or timing bound where material;
 - invariants preserved across the operation.
 
-Weak proxies include truthiness, “did not throw,” status code alone, snapshot bulk, mock call count without state, or implementation-private details. Strengthen them by naming the user- or system-visible consequence.
+Weak proxies include truthiness, “did not throw,” status code alone, empty-store runs, author-invented fixtures mirroring a reader's own guessed schema, snapshot bulk, mock call count without state, or implementation-private details. Strengthen them by naming the user- or system-visible consequence.
 
 For each scenario, ask:
 
@@ -19,6 +19,7 @@ For each scenario, ask:
 2. What observation differs between correct and incorrect behavior?
 3. Could a mock, fixture, or assertion make both look the same?
 4. What must remain unchanged on denial or failure?
+5. Did the real producer emit the test input (or was live populated state exercised), or could a reader with the wrong path or field names silently return empty/zero and still pass?
 
 When expected behavior is disputed, preserve competing oracles and seek the domain authority; do not choose the easiest assertion.
 

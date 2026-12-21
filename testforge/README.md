@@ -1,6 +1,6 @@
 # TestForge: Software Verification Operator
 
-Evaluate an explicitly submitted frozen release candidate with risk-ranked, repository-compatible evidence—and issue one bounded conclusion about what is still unsafe to ship.
+Evaluate a finished, frozen release candidate with risk-ranked, repository-compatible evidence—and issue one bounded conclusion about what is still unsafe to ship.
 
 TestForge is a portable Augment with one self-contained verification operator, one self-contained independent reviewer, progressive testing doctrine, operational artifacts, deterministic Python tools, TypeScript/Python stack guidance, three situated examples, behavioral evaluations, and a fileless fallback. Markdown is the canonical human record; JSON is the canonical machine record.
 
