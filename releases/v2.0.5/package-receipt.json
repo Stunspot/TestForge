@@ -1,0 +1,21 @@
+{
+  "schema": "cd-family-package-receipt/v1",
+  "family": "testforge",
+  "version": "2.0.5",
+  "built_at": "2026-12-21T12:00:00-06:00",
+  "status": "static-package-built",
+  "claim_boundary": "Static package and byte-parity evidence only; no host activation, live behavior, or publication claim.",
+  "codex_plugin": "codex/testforge",
+  "claude_archives": [
+    {
+      "file": "claude/software-verification-v2.0.5.zip",
+      "handle": "software-verification",
+      "sha256": "192ef21cf40c1cfe1ee01b6ae00e9fee65f671e5fa48ecca0c0cf7ce044c190d"
+    },
+    {
+      "file": "claude/verification-reviewer-v2.0.5.zip",
+      "handle": "verification-reviewer",
+      "sha256": "d988325df27da1e4788c75ac7dc987fd11450c95affde368a3ad4463aab7b033"
+    }
+  ]
+}
